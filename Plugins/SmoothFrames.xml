@@ -10,5 +10,5 @@ Toggle with Ctrl+F11. Configure the frame-rate cap in the plugin's settings cog 
 	<SourceDirectories>
 		<Directory>Plugin</Directory>
 	</SourceDirectories>
-	<Commit>34fbd41dca71313fb90bef79d1fd885be29ca52b</Commit>
+	<Commit>34fd2826c0013cf6c793ea0941ad04c5f8ee7c5f</Commit>
 </PluginData>
