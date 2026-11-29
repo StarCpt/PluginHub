@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>9253B7BE-D518-44D2-9E2C-8139C796EFBC</Id>
+  <RepoId>DrummDrumm/ProtogenVirtualDisplays</RepoId>
+  <FriendlyName>Protogen Systems - Virtual Displays</FriendlyName>
+  <Author>DrummDrumm</Author>
+  <Tooltip>Up to twelve virtual screens in your cockpit, with ship consoles and live camera feeds, set up per seat.</Tooltip>
+  <Description>
+    Virtual Displays hangs up to twelve screens in the cockpit round you while you sit in first person, fixed in place like real screens: hold Alt (free look) to look round at them.
+
+    Switch them on with Ctrl+Shift+D, the toolbar action, the seat's terminal or /vd, and set each seat's screens in the settings window (Ctrl+Alt+V). Hold Ctrl+Alt for a mouse cursor to click the screens.
+
+    Apps: ship consoles and readouts (power, drives, weapons, comms, services, flight), live feeds from the ship's cameras and camera groups, and apps from other plugins such as Docking Solutions and Target View. Many are LCD scripts too. Tag a block [VD] to show a script's screen on one. Built with SDX2 in mind; works on any server.
+
+    Client-side only: the server needs nothing. App switches and LCD script picks act like the game's own controls. Camera feeds render an extra view, so they cost some frame rate. Unofficial fan project.
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+    <Directory>Shared</Directory>
+    <Directory>Api</Directory>
+  </SourceDirectories>
+  <Commit>f162fa0bda3fd7cd2b2619ec315fd6a21f6085db</Commit>
+  <Runtimes>CLR,CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
