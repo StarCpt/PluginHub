@@ -4,7 +4,7 @@
     <Id>65ECACE0-FF8F-4166-962E-495E7A93CF78</Id>
     
     <!-- GitHub repository ID -->
-    <RepoId>lolifamily/HdrRender</RepoId>
+    <RepoId>lolimoddings/HdrRender</RepoId>
     
     <!-- The name of your plugin that will appear in the plugin list -->
     <FriendlyName>HDR Render</FriendlyName>
@@ -16,16 +16,17 @@
     <Tooltip>Full HDR pipeline: fp16 scRGB swapchain, BT.2390 tonemapping, R16 lighting buffer, separate UI brightness, emissive boost</Tooltip>
 
     <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
-    <Description>Replaces SE's SDR tonemapping pipeline with a true HDR path.
-Swapchain is upgraded to flip model R16G16B16A16_Float with scRGB color space.
-Lighting, bloom and post-process buffers are upgraded to R16G16B16A16 for full-precision HDR.
-BT.2390 tonemapping keeps the original shadows and midtones at a configurable paper white and extends highlights up to the display peak.
-Emissive billboards and GPU particles (flames, muzzle flashes, exhaust) can be boosted; diffuse content is untouched.
-UI and in-world overlays (block highlight, gizmos, crosshair) have their own brightness setting.
-Screenshots are captured as OpenEXR (HDR) and tonemapped PNG (SDR) in parallel.
-Optional G-Sync/FreeSync tearing support and low-latency mode (1-frame GPU queue).
-Auto-disables itself if it crashes during init, with a flag in the config to re-enable.
-Requires Windows HDR enabled and a supported display; can be force-enabled on SDR displays.</Description>
+    <Description>Adds a true HDR output path to Space Engineers: an FP16 scRGB swapchain.
+A BT.2390 display mapping (PQ space) replaces the engine's SDR tonemapping: the original shadows and midtones sit at a configurable scene paper white, highlights extend up to the display peak (set Peak brightness to yours).
+Partial eye adaptation keeps bright scenes brighter than vanilla (adjustable).
+UI and in-world overlays (block highlight, gizmos, crosshair) have their own brightness.
+Emissive effects (thrusters, muzzle flashes, exhaust) can be boosted; diffuse content is untouched.
+Screenshots are also exported as OpenEXR (HDR) beside a tonemapped SDR PNG.
+Rec.709 primaries, hue-preserving mapping; optional P3 gamut expansion.
+Compatible with NVIDIA DLSS (SE-DLSS).
+Optional windowed-mode tearing (VSync off, for VRR) and a 1-frame GPU queue.
+Auto-disables itself if it crashes during init, with a config flag to re-enable.
+Requires Windows HDR on the game's display; can be force-enabled on an SDR one.</Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
     <SourceDirectories>
@@ -36,5 +37,5 @@ Requires Windows HDR enabled and a supported display; can be force-enabled on SD
     <Asset Name="AssetFolder" Path="ClientPlugin/Assets/" />
 
     <!-- The current plugin version's commit hash -->
-    <Commit>082f1a50a751dc754821a27e1a902007218144c8</Commit>
+    <Commit>4b041e862d707593061609ea7e10949a0d981ad1</Commit>
 </PluginData>
