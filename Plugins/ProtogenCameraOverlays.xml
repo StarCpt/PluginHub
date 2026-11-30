@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>AB1D195E-16A3-4F70-A325-C5D7412CDDF7</Id>
+  <RepoId>DrummDrumm/ProtogenCameraOverlays</RepoId>
+  <FriendlyName>Protogen Systems Camera Overlays</FriendlyName>
+  <Author>DrummDrumm</Author>
+  <Tooltip>Themed targeting overlays on camera views, Camera LCD screens and the Target View window.</Tooltip>
+  <Description>
+    Themed overlays over a camera block's full-screen view, LCDs showing a camera (Camera LCD plugin), the Target View plugin's window and Protogen Systems - Virtual Displays' camera screens. Built for Sigma Draconis Expanse 2.
+
+    Shows the camera's name, zoom and the range to a target your ship has already locked. Forward cameras get a crosshair tied to your fixed railguns and their ready state. The target window shows your weapons' state, heat, fire control settings and painted point. It never aims or fires anything and shows no lead point.
+
+    With the Camera Panning mod, controller zoom works, and an optional setting (off by default) holds forward cameras straight ahead.
+
+    Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the SDX2 System Map's theme.
+
+    Settings: Pulsar's Config button or Ctrl+Alt+O. Bugs: https://github.com/DrummDrumm/ProtogenCameraOverlays/issues
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+    <Directory>Core</Directory>
+  </SourceDirectories>
+  <Commit>eb7d8920f101da4555dd3c19d01e7166d2459a94</Commit>
+  <Runtimes>CLR,CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
