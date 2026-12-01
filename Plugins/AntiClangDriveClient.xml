@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>53B0D698-166D-48F4-AF2B-AD785AED5C11</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>lolimoddings/AntiClangDrive</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Anti-Clang Drive</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>lolifamily</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Takes back the speed clang drives make from nothing</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Pistons, rotors, doors and merge blocks pushing into each other can make a ship gain speed from nothing, which is what clang drives run on. This plugin keeps account of every force and velocity change the game applies, and after each physics step takes back the speed no force explains, from the ship and from whatever it pushed, as if the push had conserved momentum. Collisions, characters and missiles push ships as before, and ships touching a planet, an asteroid or a station are left alone.
+
+Merge blocks no longer kick a heavy ship when a light part docks onto it, which is what merge block drives use.
+
+When a ship keeps gaining speed from nothing, its pilot and owner are warned. If it goes on, an EMP cuts its power, and again every minute while it does. The log lists what was taken back each minute. No settings.
+
+Enable it in the game for single player and the games you host. It does nothing when you join a server, install the server version there.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>4cca58f89d3afab5092f89b89d9652c9dad2da72</Commit>
+
+</PluginData>
