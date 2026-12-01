@@ -31,5 +31,5 @@ Start SteamVR before launching. DLSS is off by default; Windows installs downloa
   <Runtimes>CLR;CoreCLR;Mono</Runtimes>
   <Platforms>Windows;Proton;Linux</Platforms>
   <Hidden>false</Hidden>
-  <Commit>dbf1ed0a7768ac03567bb91c6e05bd8e9682c3a3</Commit>
+  <Commit>8c6f6354e338757c799df383b30607c031147dfc</Commit>
 </PluginData>
