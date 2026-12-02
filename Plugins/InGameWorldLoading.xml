@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-  <Id>WesternGamer/InGameWorldLoading</Id>
+  <Id>WesternSpace/InGameWorldLoading</Id>
   <FriendlyName>In Game World Loading</FriendlyName>
-  <Author>WesternGamer</Author>
+  <Author>WesternSpace</Author>
   <Tooltip>Adds the ability to load, join, or start a new world while playing in a active session.</Tooltip>
-  <Commit>b31a23d3438d026ad266266d1f522b8e282681b3</Commit>
+  <Commit>de6fe7787e660f45fd2a668885128ea1dc2aa1b9</Commit>
 </PluginData>
