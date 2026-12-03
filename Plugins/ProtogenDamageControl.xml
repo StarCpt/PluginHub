@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>ED3263D9-5571-47A3-B1F0-6FD6BBF20543</Id>
+  <RepoId>DrummDrumm/ProtogenDamageControl</RepoId>
+  <FriendlyName>Protogen Systems Damage Control</FriendlyName>
+  <Author>DrummDrumm</Author>
+  <Tooltip>Your ship as line art on the HUD, with damaged, offline and lost blocks marked.</Tooltip>
+  <Description>
+    A hull and damage-control panel. It draws the ship you fly as 3D line art, made from the blocks' own models on your graphics card, with damaged, offline and lost blocks marked, and keeps a damage log. It can also show on the ship's LCD screens and in a window on a second monitor.
+
+    Ship pictures are saved under Storage\ProtogenDamageControl so they load at once next time: about 75 MB a ship with Save every look on (the default), up to a few hundred MB in all (the 32 most recently used sets are kept).
+
+    Only your own ship is read, on your PC. /hull lists the commands; /hull move places the panels.
+
+    Bugs and requests: https://github.com/DrummDrumm/ProtogenDamageControl/issues
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Asset Name="AssetFolder" Path="ClientPlugin/Art/" />
+  <Commit>2159571eaf7965f0768ad84aeee2039f51af41e9</Commit>
+  <Runtimes>CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
