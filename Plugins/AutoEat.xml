@@ -4,12 +4,11 @@
   <RepoId>evanhawnsenn/AutoEat</RepoId>
   <FriendlyName>AutoEat</FriendlyName>
   <Author>Denis Martins</Author>
-  <Tooltip>Automatic food consumption from the personal inventory.</Tooltip>
-  <Description>English: Automatic food consumption for Space Engineers. Configure eating and no-food warning thresholds, food priority, and a quick toggle. Portuguese: Consumo automático de alimentos do inventário pessoal, com limites configuráveis, prioridade de comida e atalho rápido.</Description>
+  <Tooltip>Automatic food consumption from the engineer's personal inventory.</Tooltip>
+  <Description>AutoEat automatically consumes compatible food from the engineer's personal inventory. Configure hunger thresholds, food priority ordering, mouse-wheel scrolling, and a vertical position indicator in the character Terminal.</Description>
   <SourceDirectories>
     <Directory>.</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>1e89a24c2883d483126dfc3d9eb505e6cdd015a0</Commit>
+  <Commit>740f0200fd444010e208bbe4387a3b349e66a87f</Commit>
 </PluginData>
-
