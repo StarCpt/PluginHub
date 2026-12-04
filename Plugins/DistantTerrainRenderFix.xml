@@ -5,7 +5,7 @@
   <FriendlyName>Distant Terrain Render Fix</FriendlyName>
   <Author>MauseLoch9000</Author>
   <Tooltip>Disables distant voxel terrain flattening on planets of any size. Recommended when playing with planets larger than 300KM.</Tooltip>
-  <Description>Clientside adjustment for planetary voxel terrain shaders, that disables distant voxel terrain flattening which would otherwise cause unintended visual effects on upscaled planets. Compatible with Prism/SSGI, Experimental Linux Support. Effects are purely visual, as such there are no changes to voxels/physics.</Description>
+  <Description>Clientside adjustment for planetary voxel terrain shaders, that disables distant voxel terrain flattening which would otherwise cause unintended visual effects on upscaled planets. Compatible with Prism/SSGI and Linux. Effects are purely visual, as such there are no changes to voxels/physics.</Description>
   <SourceDirectories><Directory>ClientPlugin/</Directory></SourceDirectories>
   <Hidden>false</Hidden>
   <Commit>6c9d047fc9bfbf74457123e3386095f9901bfb99</Commit>
