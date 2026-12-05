@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>7A67DAF2-79F7-45EF-9644-9EF1FD8AEA4C</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>lolimoddings/MixedGasThrusters</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Mixed Gas Thrusters</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>lolifamily</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Fixes modded gas thrusters burning hydrogen on a shared conveyor network</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Thrusters burning a gas are grouped per conveyor network, and the game assumes a group burns only one gas. A thruster of another gas (added by a mod) on the same conveyor network as hydrogen thrusters is filed under hydrogen: it burns hydrogen, the tanks of its own gas never drain, and the fuel use of the whole group follows whichever of them was added last. If it was added first, the hydrogen thrusters burn its gas instead.
+
+This plugin gives each gas its own group, so every thruster burns its own fuel. It also fixes a vanilla mistake that can briefly file a newly built thruster under another conveyor network. Otherwise ships with only hydrogen thrusters behave as before. No settings.
+
+Use this client version for single player and worlds you host. Dedicated servers need the Magnetar version instead, players joining one should enable this client version too, as their game simulates thrust as well.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>97efa0f1baedd073784bd0ca63311c94cc500da0</Commit>
+
+</PluginData>
