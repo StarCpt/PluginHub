@@ -18,7 +18,7 @@
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
   <Asset Name="AssetFolder" Path="ClientPlugin/Art/" />
-  <Commit>2159571eaf7965f0768ad84aeee2039f51af41e9</Commit>
+  <Commit>49b3dd8626b0629cad449c1b050eb973274ae247</Commit>
   <Runtimes>CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
