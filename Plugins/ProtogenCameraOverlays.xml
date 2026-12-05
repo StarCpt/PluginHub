@@ -10,7 +10,7 @@
 
     Shows the camera's name, zoom and the range to a target your ship has already locked. Forward cameras get a crosshair tied to your fixed railguns and their ready state. The target window shows your weapons' state, heat, fire control settings and painted point. It never aims or fires anything and shows no lead point.
 
-    With the Camera Panning mod, controller zoom works, and an optional setting (off by default) holds forward cameras straight ahead.
+    With the Camera Panning mod, controller zoom works, and the mod obeys each camera's "Enable panning" checkbox in the terminal.
 
     Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the SDX2 System Map's theme.
 
@@ -20,7 +20,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>2b43927e77f60c1bbf576f69065f35a618ff680e</Commit>
+  <Commit>b1812700e77c36062cf70e66b5a608d04899610e</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
