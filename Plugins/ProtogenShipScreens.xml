@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>21F371B0-DB9A-4247-8891-ED533C08214A</Id>
+  <RepoId>DrummDrumm/ProtogenShipScreens</RepoId>
+  <FriendlyName>Protogen Systems - Ship Screens</FriendlyName>
+  <Author>DrummDrumm</Author>
+  <Tooltip>Ship consoles for your LCDs. Not needed if you use Protogen Systems - Virtual Displays, which has them already.</Tooltip>
+  <Description>
+    NOT NEEDED IF YOU USE PROTOGEN SYSTEMS - VIRTUAL DISPLAYS: it already has every one of these screens. With both on,
+    this plugin does nothing.
+
+    Ship Screens adds ship consoles to every LCD's script list: power and reactor, drives and fuel, weapons, comms,
+    approach, flight panels, services, cockpit consoles, and single-panel versions to read them at a larger size. Pick a
+    "Protogen ..." script on any LCD, cockpit or programmable block screen. Built with SDX2 in mind; works on any
+    server.
+
+    Client-side only: the server needs nothing. The screens are drawn on your PC, so players without the plugin see
+    them blank, and one who can use the screen (a faction mate, say) switches it back to no script for everyone when
+    they come near it: the game does that with any script it doesn't know. Unofficial fan project.
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Commit>018c248f602bf9e6dc6c0e1986893a92ce95b343</Commit>
+  <Runtimes>CLR,CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
