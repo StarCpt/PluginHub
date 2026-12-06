@@ -12,7 +12,7 @@
 
     Apps: ship consoles and readouts (power, drives, weapons, comms, services, flight), live feeds from the ship's cameras and camera groups, and apps from other plugins such as Docking Solutions and Target View. Many are LCD scripts too. Tag a block [VD] to show a script's screen on one. Built with SDX2 in mind; works on any server.
 
-    Client-side only: the server needs nothing. App switches and LCD script picks act like the game's own controls. Camera feeds render an extra view, so they cost some frame rate. Unofficial fan project.
+    Client-side only: the server needs nothing. App switches and LCD script picks act like the game's own controls. Camera feeds render an extra view, so they cost some frame rate. Unofficial fan project. Bugs: https://github.com/DrummDrumm/ProtogenVirtualDisplays/issues
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
