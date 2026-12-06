@@ -21,7 +21,7 @@
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
-  <Commit>018c248f602bf9e6dc6c0e1986893a92ce95b343</Commit>
+  <Commit>695c8a2fb7cd129b6a2ad4795af974fbabea51f3</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
