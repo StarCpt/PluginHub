@@ -16,7 +16,7 @@
 
     Client-side only: the server needs nothing. The screens are drawn on your PC, so players without the plugin see
     them blank, and one who can use the screen (a faction mate, say) switches it back to no script for everyone when
-    they come near it: the game does that with any script it doesn't know. Unofficial fan project.
+    they come near it: the game does that with any script it doesn't know. Unofficial fan project. Bugs: https://github.com/DrummDrumm/ProtogenShipScreens/issues
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
