@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>A68040BC-5A4E-41CA-871F-4C5244EE1C21</Id>
+  <RepoId>DrummDrumm/ProtogenSuitHud</RepoId>
+  <FriendlyName>Protogen Systems Suit HUD</FriendlyName>
+  <Author>DrummDrumm</Author>
+  <Tooltip>A suit readout panel on the HUD in six styles, in place of the game's own suit HUD.</Tooltip>
+  <Description>
+    Shows a suit panel on the HUD while you are on foot (or in a seat too): oxygen, propellant, suit power, health, speed, gravity, the air and temperature outside and the suit's switches, on tabs (SUIT, MED, THRUST, ENVIRO, COM). A level under 10 % is marked with a blinking warning. The game's own suit HUD is left out while the panel shows.
+
+    Six styles: wrist panel, red drum, systems panel, gauge panel, lock reticle and route strip. Each can have a dark plate behind it or be drawn straight over the game view.
+
+    Ctrl+Alt+' opens the settings, where the keys can be changed. Hold Ctrl+Alt for a mouse cursor: click tabs and switches, drag the panel, mouse wheel to resize it.
+
+    Client side only: nothing extra is sent to the server. Bugs: https://github.com/DrummDrumm/ProtogenSuitHud/issues
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Commit>fbc0224a2eb95e93060de7e28d70f9e96e21743b</Commit>
+  <Runtimes>CLR,CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
