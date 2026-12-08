@@ -17,5 +17,5 @@
         <Directory>ImpostorsMod/Mod/Data/Scripts/Impostors</Directory>
     </SourceDirectories>
     <Asset Name="ImpostorsMod" Path="ImpostorsMod/Mod" />
-    <Commit>0d8ddf826edb6dcb67224246b7217ecf2eb48a43</Commit>
+    <Commit>e34c9886b2aeedcea9b1ad09e2072ae2f4198133</Commit>
 </PluginData>
