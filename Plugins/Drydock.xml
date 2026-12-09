@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>D168CAAB-D398-41C3-B2AB-93233B6211A8</Id>
+  <RepoId>VanirDev/se-drydock</RepoId>
+  <FriendlyName>Drydock</FriendlyName>
+  <Author>VanirDev</Author>
+  <Tooltip>CAD-style, mouse driven ship editor for offline creative worlds</Tooltip>
+  <Description>Drydock adds a CAD-style ship editor to Space Engineers. Orbit, pan and zoom around the ship with the mouse and build from on-screen panels instead of flying around in first person.
+
+To open it, load an offline single player creative world, look at a grid and press Ctrl+Shift+Y.
+
+Place blocks from a palette, in lines and rectangles. Select, copy, paste, move and rotate them with a gizmo, paint them, make array copies, and use mirror planes and rotational symmetry. Every change can be undone.
+
+When the design is done, save it as a blueprint (Ctrl+B) and build it in survival with a projector.
+
+Requires Space Engineers 1.211 or newer. Controls and bug reports: https://github.com/VanirDev/se-drydock</Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Commit>832c7d56b5acdaeef8b825ff24b148518bceaabc</Commit>
+  <Runtimes>CLR</Runtimes>
+  <Platforms>Windows</Platforms>
+</PluginData>
