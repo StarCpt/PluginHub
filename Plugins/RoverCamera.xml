@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>43E9A2E5-6E58-4700-8DD5-529D14490405</Id>
+  <RepoId>GV-Server-Mods/GVK-ShipCamera</RepoId>
+  <FriendlyName>Rover Camera</FriendlyName>
+  <Author>GV Server Mods</Author>
+  <Tooltip>Third-person ship camera for planets: look up at aircraft without the camera jamming under your hull.</Tooltip>
+  <Description>
+    Made for the GV: Deserts of Kharak server. While you pilot a cockpit in third person on a planet, the camera takes gravity as up and orbits the top of your grid, so the horizon stays level. In space, up is your ship's up. Look up and the camera swings down while the view tilts past your hull to the sky. Near the ground or a deck it stops above it instead of jamming under the hull.
+
+    Press / to switch mouse modes. Free look on Alt: the mouse flies the ship as the camera sees it, even upside down, and Alt aims the camera. Mouse on camera: the mouse only aims the camera, as it always does in passenger seats. Alt + scroll zooms; the wheel alone stays with WeaponCore. WeaponCore aiming still works. First person, turrets and camera blocks keep the game's own camera.
+
+    Tune every number under Settings in the plugin list. Report bugs at https://github.com/GV-Server-Mods/GVK-ShipCamera/issues
+  </Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Commit>8d2c945c022f17e1d8157ccefc29e44b47d289cd</Commit>
+</PluginData>
