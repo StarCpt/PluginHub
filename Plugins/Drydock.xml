@@ -17,7 +17,7 @@ Requires Space Engineers 1.211 or newer. Controls and bug reports: https://githu
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
-  <Commit>9a55cfaa297853674ed676483df0dea654c7de3a</Commit>
+  <Commit>832c7d56b5acdaeef8b825ff24b148518bceaabc</Commit>
   <Runtimes>CLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
