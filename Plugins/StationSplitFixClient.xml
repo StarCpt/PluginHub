@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>F24C5D5A-4118-44CA-82AC-133D54898DA2</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>lolimoddings/StationSplitFix</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Station Split Fix</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>lolifamily</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Fixes split station parts above 1024 blocks staying static in the air</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>With Unsupported Stations disabled (the default), every part of a split static grid turns dynamic unless one of its blocks touches voxels. Parts above 1024 blocks skip this check and stay static whenever their bounding box contains voxels, so large chunks of destroyed bases hang in the air.
+
+This plugin removes the 1024 block shortcut, so every part gets the game's own per block check. Large static grids pasted near voxels get the same check. Stations made with the Convert to station button stay static, as in vanilla.
+
+The No Unsupported Stations mod instead asks the game to convert every part to a ship after the split. That checks each part that stays static a second time, by stricter rules (block corners in voxels), and also converts parts of stations made with the button.
+
+Use this client version for single player and worlds you host. Dedicated servers need the Magnetar version instead, players joining one need nothing. No settings.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>f135a9590c899def2c055791a62422198644caae</Commit>
+
+</PluginData>
