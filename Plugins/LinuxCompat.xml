@@ -21,13 +21,13 @@
 	</NuGetReferences>
 
     <Asset Name="LinuxDependencies"
-           Url="https://github.com/CometWorks/linux-dependencies/releases/download/v1.0.42/se1-dependencies.tar.gz"
-           Sha256="f56e59a0f56fafb252209c99389e5c4c2463a325f4f1848edfb3eede331714aa"
+           Url="https://github.com/CometWorks/linux-dependencies/releases/download/v1.0.49/se1-dependencies.tar.gz"
+           Sha256="fb4d50ab0616536f637828c201a479caf5c085c100799bf6fab68bf5a9c77a1c"
            Extract="true"
            Placement="Bin" />
 
     <Asset Name="NativeWrappers"
-           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.72/se1-native-wrappers.tar.gz"
+           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.77/se1-native-wrappers.tar.gz"
            Sha256="31ecc0ff2bd4901b39eef301899d7adc3215a540cf4d1a7d9877a529b5a3e84f"
            Extract="true"
            Placement="Bin" />
