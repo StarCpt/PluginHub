@@ -8,7 +8,7 @@
   <Description>
     Themed overlays over a camera block's full-screen view, LCDs showing a camera (Camera LCD plugin), the Target View plugin's window and Protogen Systems - Virtual Displays' camera screens. Built for Sigma Draconis Expanse 2.
 
-    Shows the camera's name, zoom and the range to a target your ship has already locked. Forward cameras get a crosshair tied to your fixed railguns and their ready state. The target window shows your weapons' state, heat, fire control settings and painted point. It never aims or fires anything and shows no lead point.
+    Shows the camera's name, zoom and the range to a target your ship has already locked. Forward cameras get a crosshair tied to your fixed railguns and their ready state. The target window shows your weapons' state, ammo, heat, fire control, painted point and railgun aim. In third person a marker shows the nose. It never aims or fires anything and shows no lead point.
 
     With the Camera Panning mod, controller zoom works, and the mod obeys each camera's "Enable panning" checkbox in the terminal.
 
@@ -20,7 +20,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>b1812700e77c36062cf70e66b5a608d04899610e</Commit>
+  <Commit>1fd1936397b3ce50b3c686be2e49e8ee52070909</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
