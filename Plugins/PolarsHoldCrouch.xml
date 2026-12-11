@@ -24,6 +24,7 @@ Settings (Settings button in the Pulsar plugin list, also in game):
 No effect in cockpits, seats, on ladders, in spectator, in menus or while chat is open.
 
 Client-side only, no server install. No Harmony patches.
+Works on Pulsar Legacy and Interim.
 Tested in single player and on a dedicated server.
 
 Known issues: none reported.
@@ -32,10 +33,13 @@ Bugs and suggestions:
 https://github.com/Po11arr/PolarsHoldCrouch/issues
 </Description>
 
+    <!-- Legacy (.NET Framework, Windows and Mono) and Interim (.NET 10) -->
+    <Runtimes>CLR;CoreCLR;Mono</Runtimes>
+
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
-    <Commit>0f4fe706243710d8e8515dd13580d9e70c87264b</Commit>
+    <Commit>c25ba9b69e5e088c2ef42c4906bf3b30cc0e818a</Commit>
 
 </PluginData>
