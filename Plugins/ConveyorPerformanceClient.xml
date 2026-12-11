@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>9BB3CBED-9581-40C0-9537-CE3C9F7D9877</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>lolimoddings/ConveyorPerformance</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Conveyor Performance</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>lolifamily</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Faster conveyor network recomputation, with the same results as the game</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Every time a conveyor network changes, the game works out again into which inventories each block can push items. It walks the whole network once for every item the block may push: 78 walks for an assembler. Checking whether an item can reach an inventory walks the whole network too, even after reaching it. Every conveyor junction, T and X piece adds to each walk, tubes do not.
+
+This plugin walks once for all items taking the same way, and stops the reachability check at its destination. The results are the same as in the game: the same inventories in the same order. No settings.
+
+Enable it in the game and on the dedicated server. The game client recomputes the conveyor networks of the ships and stations it has loaded as well, and in single player or in a game you host it does all the work of the server.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>2f8166a1dd3ddec9456acca265014e693260aeee</Commit>
+
+</PluginData>
