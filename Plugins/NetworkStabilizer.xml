@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <Id>40EC3B84-73DE-4E74-A7B4-A186C816B361</Id>
+
+    <RepoId>viktor-ferenczi/se-network-stabilizer</RepoId>
+
+    <FriendlyName>Network Stabilizer</FriendlyName>
+
+    <Author>Viktor Ferenczi</Author>
+
+    <Tooltip>Smooths out jitter, packet loss and reordering on bad connections. Works only on servers running the Network Stabilizer server plugin.</Tooltip>
+
+    <Description>
+        For players whose connection has enough bandwidth but varying latency, packet loss or reordering.
+
+        It needs the Network Stabilizer server plugin on the server. On other servers it does nothing.
+
+        On the unreliable game traffic it drops duplicate packets, puts reordered ones back in order, delays packets to the measured P99 latency to remove the jitter, and rebuilds lost packets from Reed-Solomon parity. At very high loss it sends every packet more than once.
+
+        Every feature runs on automatic by default and can be configured. The measured link quality is remembered per server.
+
+        Report bugs as GitHub issues of viktor-ferenczi/se-network-stabilizer.
+    </Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <Commit>e598448ad057a7b462218fee1bc186de65b45412</Commit>
+
+</PluginData>
