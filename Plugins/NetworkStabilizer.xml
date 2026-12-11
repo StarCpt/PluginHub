@@ -9,12 +9,12 @@
 
     <Author>Viktor Ferenczi</Author>
 
-    <Tooltip>Cuts the lag from packet loss and reordering on bad connections. Works only on servers running the Network Stabilizer server plugin.</Tooltip>
+    <Tooltip>Cuts the lag from packet loss and reordering on bad connections. Works on servers running the Network Stabilizer server plugin, and in games hosted by a friend with this plugin.</Tooltip>
 
     <Description>
         For players whose connection has enough bandwidth but varying latency, packet loss or reordering.
 
-        It needs the Network Stabilizer server plugin on the server. On other servers it does nothing.
+        It needs the Network Stabilizer server plugin on the dedicated server, or this plugin on the friend hosting the game. When you host, it stabilizes friends joining with it.
 
         On the unreliable game traffic it drops duplicate packets, puts reordered ones back in order without holding them for more than 20 ms, and rebuilds lost packets from Reed-Solomon parity. At very high loss it sends every packet more than once.
 
@@ -30,6 +30,6 @@
         <Directory>Shared</Directory>
     </SourceDirectories>
 
-    <Commit>2b9d2beb3999775708fe10a05998b3537e14a45e</Commit>
+    <Commit>09e790386eda80aaf3195d56a8ea97b0f581de02</Commit>
 
 </PluginData>
