@@ -30,6 +30,6 @@
         <Directory>Shared</Directory>
     </SourceDirectories>
 
-    <Commit>d3d9deccdddb508d60a5c5a3cf39161f61722446</Commit>
+    <Commit>bb9ca5b8db2733276c2e551f8556bc9c07001d76</Commit>
 
 </PluginData>
