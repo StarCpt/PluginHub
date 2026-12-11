@@ -17,7 +17,7 @@
         Keys: none of its own. Aim with your usual key; hold or toggle aim is the vanilla option in Options &gt; Game.
         Settings: coefficient 0 to 2, ADS multiplier, zoom time, default zoom 1 to 6x, one row per weapon.
 
-        Client-side only, works on any server. Only your view and mouse speed change.
+        Client-side only, any server, Legacy and Interim Pulsar. Only your view and mouse speed change.
         Compatible with Polar's PVP Lean, Scrollable FOV and Zoom (their zoom stacks on top).
         Known issues: modded guns join the list once a world with them is loaded.
 
@@ -31,6 +31,6 @@
 
     <Hidden>false</Hidden>
 
-    <Commit>d97cece8560018b1bb9a0cc057ebf302dc28ddbd</Commit>
+    <Commit>e3d7407722c188410695cf818601cd7fc61310ca</Commit>
 
 </PluginData>
