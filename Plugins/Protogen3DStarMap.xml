@@ -10,13 +10,13 @@
   <Description>
     An interactive 3D map of the Sigma Draconis Expanse 2 (SDX2) system: the worlds, the Belt, the Trojans and Greeks, the Nexus sector borders, your ship with its trail and heading, your saved GPS points and the destination picked in Flip and Burn's N list. Turn, move and zoom it as a window beside the N list, full screen, pinned in a corner, on a second monitor (with touch) or on the Virtual Displays plugin's cockpit screens. A camera view shows the destination as you close on it. Six themes with their own colours and ship icons. The map plans no routes and flies nothing; another plugin, such as the companion Route Planner, can hand it a route to draw.
 
-    Client side only. It reads your own ship, your GPS list and Flip and Burn's list, and writes nothing to the world: no block, no programmable block, not Flip and Burn's selection. It reads nothing from the Spectrum mod. The only other grid it looks at is the one at your destination, to aim the camera view, and only if your client already has it loaded. It stays off in worlds without Flip and Burn and hides in admin mode and spectator; when AFK the displays stay current but keys and mouse do nothing. No station is built in: a station is drawn only when its GPS point is in your own GPS list.
+    Client side only. It reads your own ship, your GPS list, Flip and Burn's list and the points of interest SDX2's GameCore mod has already sent your client (the ones in the N list), and writes nothing to the world: no block, no programmable block, not Flip and Burn's selection. It reads nothing from the Spectrum mod. The only other grid it looks at is the one at your destination, to aim the camera view, and only if your client already has it loaded. It stays off in worlds without Flip and Burn and hides in admin mode and spectator; when AFK the displays stay current but keys and mouse do nothing. No station is built in: a station is drawn when its GPS point is in your own GPS list or it is one of GameCore's points of interest you have discovered. Undiscovered points of interest show as "Unknown Point of Interest" markers, as in the N list.
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>2a3c6df71c4638221a0d3148eda602a91111fb5a</Commit>
+  <Commit>df3f93ce9981c619ebc12a68a8090d6c9a615711</Commit>
   <!-- CLR = Pulsar Legacy (.NET Framework 4.8), CoreCLR = Pulsar Interim (.NET 10). -->
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
