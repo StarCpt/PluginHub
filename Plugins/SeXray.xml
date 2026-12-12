@@ -7,9 +7,9 @@
   <Tooltip>Shows the ore deposits your own ore detectors have found as coloured volumes in the terrain</Tooltip>
   <Description>Fills in the ore deposits your own ore detectors have already found as translucent coloured volumes inside the terrain, so you can plan a tunnel instead of guessing where a vein goes.
 
-The plugin draws only what the vanilla HUD already knows. It reads MyHud.OreMarkers and extracts the voxel cells those markers name, keeping only the materials each marker reported for them. Nothing is extrapolated, the marker radius is not expanded, and no detector is read directly. Where the detector data ends, the overlay ends.
+The plugin draws only what the vanilla HUD already knows. It reads MyHud.OreMarkers and extracts the voxel cells those markers name, keeping only the materials each marker reported for them. Nothing is extrapolated, the marker radius is not expanded, and no detector is read directly. A detector reports whole cells and both the vanilla labels and the plugin use them as reported, so the coverage is the same and is not trimmed to a nominal range. The difference is presentation: vanilla shows one averaged point per material at the nearest marker, while the plugin draws every reported cell at 1 m resolution. Where the detector data ends, the overlay ends.
 
-Ctrl+X switches this overlay on and off; the vanilla HUD labels are untouched. The key can be rebound in the plugin's settings dialog, which opens with Ctrl+Alt+/. The plugin runs on your PC only and never talks to a server.
+Alt+X switches this overlay on and off; the vanilla HUD labels are untouched. The key can be rebound in the plugin's settings dialog, which opens with Ctrl+Alt+/. The plugin runs on your PC only and never talks to a server.
 
 Requires Space Engineers 1.211 or newer. Screenshots and bug reports: https://github.com/ThaEin/se-xray-plugin</Description>
   <SourceDirectories>
@@ -17,7 +17,7 @@ Requires Space Engineers 1.211 or newer. Screenshots and bug reports: https://gi
   </SourceDirectories>
   <Asset Name="AssetFolder" Path="src/ClientPlugin/Shaders" />
   <Asset Name="Localization" Path="src/ClientPlugin/Localization" />
-  <Commit>d6a182daeb43bc3316af5f1fa179fd705d48caaa</Commit>
+  <Commit>12e0601ccd845ca189cfc59f12c4cb952020dbe9</Commit>
   <Runtimes>CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
