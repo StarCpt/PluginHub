@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- Stable plugin id. Never change this. The plugin also uses it as its Harmony id prefix. -->
+    <Id>AE72EBB8-F4A8-4ADB-A400-19CC46FDAB79</Id>
+    <RepoId>PhoenixTheSage/SE-Vulkan</RepoId>
+    <FriendlyName>Vulkan</FriendlyName>
+    <Author>PhoenixTheSage</Author>
+    <Tooltip>Experimental native Vulkan 1.4 renderer. Restart required to switch.</Tooltip>
+    <Description>
+Experimental native Vulkan 1.4 renderer for Space Engineers.
+
+Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only support DX11 switch the game back to DX11; the Pulsar status panel names them.
+    </Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <!-- Lib.Harmony 2.4.2 and Mono.Cecil 0.11.6 are supplied and referenced by Pulsar itself, so no NuGetReferences. -->
+
+    <!-- Runtime assets: native library, SPIR-V, stock shader catalog, DXC/SPIRV-Tools and the
+         libmpv/FFmpeg media runtime. One zip per platform is built by scripts/package-assets.py
+         from the 1.9.2 commit (native sources unchanged since) and attached to the assets-1.9.2 release, with release-manifest.json
+         listing every file's SHA-256. Pulsar downloads the zip for the running platform, checks its
+         hash and extracts it into Bin beside plugin.dll, where the plugin looks for its assets. -->
+    <Asset Name="RuntimeWindows"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.9.2/se-vulkan-assets-win-x64.zip"
+           Sha256="9ec163395537c00d1e7df68a6bfe511090502350b8c3b938c88e0207e89b5958"
+           Extract="true"
+           Placement="Bin"
+           Platforms="Windows" />
+
+    <Asset Name="RuntimeLinux"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.9.2/se-vulkan-assets-linux-x64.zip"
+           Sha256="527b85ca29ba11fdbb6351146fc3b011f0da4be335929d68ac4b5df6350be867"
+           Extract="true"
+           Placement="Bin"
+           Platforms="Linux" />
+
+    <Runtimes>CLR,CoreCLR</Runtimes>
+    <Platforms>Windows,Linux</Platforms>
+
+    <Hidden>true</Hidden>
+
+    <!-- SE-Vulkan 1.10.0 -->
+    <Commit>50f57f3fa6f72ab99682c2850635c5649ebb7926</Commit>
+
+</PluginData>
