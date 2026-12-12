@@ -19,21 +19,24 @@ Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only sup
 
     <!-- Lib.Harmony 2.4.2 and Mono.Cecil 0.11.6 are supplied and referenced by Pulsar itself, so no NuGetReferences. -->
 
-    <!-- Runtime assets: native library, SPIR-V, stock shader catalog, DXC/SPIRV-Tools and the
-         libmpv/FFmpeg media runtime. One zip per platform is built by scripts/package-assets.py
-         from the 1.9.2 commit (native sources unchanged since) and attached to the assets-1.9.2 release, with release-manifest.json
-         listing every file's SHA-256. Pulsar downloads the zip for the running platform, checks its
-         hash and extracts it into Bin beside plugin.dll, where the plugin looks for its assets. -->
+    <!-- Runtime assets: native library, SPIR-V, DXC/SPIRV-Tools, the libmpv/FFmpeg media runtime and
+         the stock shader catalog manifests (no compiled game shaders; the plugin builds those from
+         the installed game on first launch). One zip per platform is built by GitHub Actions
+         (release-assets.yml) from the pinned commit and published as the assets-1.11.0 release with
+         release-manifest.json listing every file's SHA-256. Each zip has a build provenance attestation:
+         gh attestation verify <zip> -R PhoenixTheSage/SE-Vulkan
+         Pulsar downloads the zip for the running platform, checks its hash and extracts it into Bin
+         beside plugin.dll, where the plugin looks for its assets. -->
     <Asset Name="RuntimeWindows"
-           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.9.2/se-vulkan-assets-win-x64.zip"
-           Sha256="9ec163395537c00d1e7df68a6bfe511090502350b8c3b938c88e0207e89b5958"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.11.0/se-vulkan-assets-win-x64.zip"
+           Sha256="d1a54dfdd2847ae2151f4eb0878340d25e952d48a2db93fbfb3ef667bf2f3f56"
            Extract="true"
            Placement="Bin"
            Platforms="Windows" />
 
     <Asset Name="RuntimeLinux"
-           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.9.2/se-vulkan-assets-linux-x64.zip"
-           Sha256="527b85ca29ba11fdbb6351146fc3b011f0da4be335929d68ac4b5df6350be867"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.11.0/se-vulkan-assets-linux-x64.zip"
+           Sha256="db544fa379638c26ac10374c580a5014d4e1a5928af7e8b3291969511826a518"
            Extract="true"
            Placement="Bin"
            Platforms="Linux" />
@@ -43,7 +46,7 @@ Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only sup
 
     <Hidden>true</Hidden>
 
-    <!-- SE-Vulkan 1.10.0 -->
-    <Commit>50f57f3fa6f72ab99682c2850635c5649ebb7926</Commit>
+    <!-- SE-Vulkan 1.11.0 -->
+    <Commit>63ea409cdf81f479bbc8d0f6652cf7cc5be8c69e</Commit>
 
 </PluginData>
