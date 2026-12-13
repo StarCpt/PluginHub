@@ -22,7 +22,7 @@ Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only sup
     <!-- Runtime assets: native library, SPIR-V, DXC/SPIRV-Tools, the libmpv/FFmpeg media runtime and
          the stock shader catalog manifests (no compiled game shaders; the plugin builds those from
          the installed game on first launch). One zip per platform is built by GitHub Actions
-         (release-assets.yml) from the pinned commit and published as the assets-1.11.0 release with
+         (release-assets.yml) from commit 63ea409 (1.11.0) and published as the assets-1.11.0 release with
          release-manifest.json listing every file's SHA-256. Each zip has a build provenance attestation:
          gh attestation verify <zip> -R PhoenixTheSage/SE-Vulkan
          Pulsar downloads the zip for the running platform, checks its hash and extracts it into Bin
@@ -46,7 +46,7 @@ Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only sup
 
     <Hidden>true</Hidden>
 
-    <!-- SE-Vulkan 1.11.0 -->
-    <Commit>63ea409cdf81f479bbc8d0f6652cf7cc5be8c69e</Commit>
+    <!-- SE-Vulkan 1.11.1: managed-code changes only, so the 1.11.0 assets still apply -->
+    <Commit>b7b698fec3ff16359dfd4bd4801777d55df7eae4</Commit>
 
 </PluginData>
