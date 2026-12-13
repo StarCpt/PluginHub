@@ -8,12 +8,12 @@
     <Description>
         Clicked the wrong world? Hold Escape on the loading screen to cancel and go straight back to the main menu.
 
-        The load stops at the next safe point, also while waiting for a server or for terrain at the end. The world is not saved, and Continue still opens the world you played before. Works for single player loads and server joins.
+        The load stops at the next safe point, also while waiting for a server or for terrain at the end. The world is not saved. Works for single player loads and server joins.
 
         Settings (Plugins menu, Cancel World Load): cancel key with Ctrl/Alt/Shift, hold time (0 cancels on a tap), and the on-screen hint.
     </Description>
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
-    <Commit>c035202148066a25240c432bdc63b3aaa38ff34c</Commit>
+    <Commit>eb19a719b97669a1e1a460742c1f3eb08edcd886</Commit>
 </PluginData>
