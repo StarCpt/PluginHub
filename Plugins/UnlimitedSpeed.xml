@@ -1,0 +1,25 @@
+﻿<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>2483ad24-f15c-4d8f-84ef-6ae62b90d139</Id>
+  <RepoId>ampynjord/UnlimitedSpeed</RepoId>
+  <FriendlyName>Unlimited Speed</FriendlyName>
+  <Author>ampynjord</Author>
+  <Tooltip>Remove or customize the speed limit for grids and players.</Tooltip>
+  <Description>Remove or customize the speed limit for small grids, large grids and players.
+
+Modes:
+- Game default: vanilla limits.
+- Unlimited: no speed limit.
+- Global: one limit for everything.
+- Per category: set small grid, large grid and player/jetpack separately.
+
+The speed dial adapts to your limit. Open the settings with the gear button in Pulsar.
+Works locally: in multiplayer, the host or server runs the physics.
+
+Bugs or feedback: contact ampynjord on GitHub (https://github.com/ampynjord/UnlimitedSpeed).</Description>
+  <SourceDirectories>
+    <Directory>UnlimitedSpeed</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>5f494090025d545c2f6c038a449090eab02b2dd6</Commit>
+</PluginData>
