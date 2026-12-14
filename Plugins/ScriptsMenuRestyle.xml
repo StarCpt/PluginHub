@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>4cfc4f67-666d-453f-bb5d-befac5d0068d</Id>
+    <RepoId>theScriptHD/ScriptsMenuRestyle</RepoId>
+    <FriendlyName>Script's Menu Restyle</FriendlyName>
+    <Author>theScriptHD</Author>
+    <Tooltip>Sci-fi glass look for the vanilla menus, without changing the layout.</Tooltip>
+    <Description>
+        Gives the vanilla menus a sci-fi glass look: petrol glass panels, ice cyan accents, glowing frames and subtle animations.
+        Layout and positions stay exactly vanilla.
+
+        Restyled: G menu, terminal, inventory, production, block info panel, chat, tabs, lists, scrollbars, text boxes and GPS markers.
+        Uses the Oxanium font with the same metrics as the vanilla font, so no text moves or overflows.
+        Frames stay visible at low UI background opacity.
+
+        Turn parts off by creating an empty file in %AppData%\SpaceEngineers\Storage:
+        ScriptsMenuRestyle_NoFont.txt (vanilla font), ScriptsMenuRestyle_NoAnim.txt (no animations), ScriptsMenuRestyle_NoSweep.txt (no light sweep).
+
+        Client side only, works on any server.
+        Oxanium font by The Oxanium Project Authors, SIL Open Font License 1.1.
+    </Description>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+    <Asset Name="AssetFolder" Path="Assets" />
+    <Commit>915a551fa2047db961ef5d1f01f25dbc5f31ab98</Commit>
+</PluginData>
