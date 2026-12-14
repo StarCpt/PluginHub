@@ -36,6 +36,6 @@ Transport: MCP Streamable HTTP (not SSE). POST JSON-RPC to http://localhost:9876
         <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.3.0" />
     </NuGetReferences>
 
-    <Commit>a7200284481ad4f8083ad99b314ac2094809ac2e</Commit>
+    <Commit>8e9771a6e461aef5517344431a85191d2d2adde0</Commit>
 
 </PluginData>
