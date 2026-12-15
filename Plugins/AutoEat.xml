@@ -6,9 +6,6 @@
   <Author>Denis Martins</Author>
   <Tooltip>Automatic food consumption from the engineer's personal inventory.</Tooltip>
   <Description>AutoEat automatically consumes compatible food from the engineer's personal inventory. Configure hunger thresholds, food priority ordering, mouse-wheel scrolling, and a vertical position indicator in the character Terminal.</Description>
-  <SourceDirectories>
-    <Directory>.</Directory>
-  </SourceDirectories>
   <Hidden>false</Hidden>
   <Commit>42a24f9cb7009e4a6b86616efc5ecda0291b3d90</Commit>
 </PluginData>
