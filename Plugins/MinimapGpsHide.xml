@@ -19,5 +19,5 @@ Config: MinimapGpsHide.cfg next to the DLL (HideMode=Always|OnlyWhenMapsVisible,
   <Hidden>false</Hidden>
   <Runtimes>CLR,Mono</Runtimes>
   <!-- Replace with the full 40-char commit hash of the published source (pluginhub/set-commit.sh). -->
-  <Commit>fc5cd48e2e98a145c218469a6982da38e061dddd</Commit>
+  <Commit>4a6f53d1b3522a4f6c5eb9aac930f70caef8961d</Commit>
 </PluginData>
