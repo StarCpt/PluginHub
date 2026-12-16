@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- Stable plugin id. Never change this. The plugin also uses it as its Harmony id prefix. -->
+    <Id>AE72EBB8-F4A8-4ADB-A400-19CC46FDAB79</Id>
+    <RepoId>PhoenixTheSage/SE-Vulkan</RepoId>
+    <FriendlyName>Vulkan</FriendlyName>
+    <Author>PhoenixTheSage</Author>
+    <Tooltip>Experimental native Vulkan 1.4 renderer. Restart required to switch.</Tooltip>
+    <Description>
+Experimental native Vulkan 1.4 renderer for Space Engineers.
+
+Choose Display > Renderer > Vulkan, then restart. Graphics plugins that only support DX11 switch the game back to DX11; the Pulsar status panel names them.
+    </Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <!-- Lib.Harmony 2.4.2 and Mono.Cecil 0.11.6 are supplied and referenced by Pulsar itself, so no NuGetReferences. -->
+
+    <!-- Runtime assets: native library, SPIR-V, DXC/SPIRV-Tools, the libmpv/FFmpeg media runtime and
+         the stock shader catalog manifests (no compiled game shaders; the plugin builds those from
+         the installed game on first launch). One zip per platform is built by GitHub Actions
+         (release-assets.yml) from commit 63ea409 (1.11.0) and published as the assets-1.11.0 release with
+         release-manifest.json listing every file's SHA-256. Each zip has a build provenance attestation:
+         gh attestation verify <zip> -R PhoenixTheSage/SE-Vulkan
+         Pulsar downloads the zip for the running platform, checks its hash and extracts it into Bin
+         beside plugin.dll, where the plugin looks for its assets. -->
+    <Asset Name="RuntimeWindows"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.11.0/se-vulkan-assets-win-x64.zip"
+           Sha256="d1a54dfdd2847ae2151f4eb0878340d25e952d48a2db93fbfb3ef667bf2f3f56"
+           Extract="true"
+           Placement="Bin"
+           Platforms="Windows" />
+
+    <Asset Name="RuntimeLinux"
+           Url="https://github.com/PhoenixTheSage/SE-Vulkan/releases/download/assets-1.11.0/se-vulkan-assets-linux-x64.zip"
+           Sha256="db544fa379638c26ac10374c580a5014d4e1a5928af7e8b3291969511826a518"
+           Extract="true"
+           Placement="Bin"
+           Platforms="Linux" />
+
+    <Runtimes>CLR,CoreCLR</Runtimes>
+    <Platforms>Windows,Linux</Platforms>
+
+    <Hidden>true</Hidden>
+
+    <!-- SE-Vulkan 1.11.1: managed-code changes only, so the 1.11.0 assets still apply -->
+    <Commit>b7b698fec3ff16359dfd4bd4801777d55df7eae4</Commit>
+
+</PluginData>
