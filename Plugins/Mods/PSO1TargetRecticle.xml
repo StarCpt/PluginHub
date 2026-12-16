@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ModPlugin">
+  <!-- Place the steam id of your workshop item here. -->
+  <Id>3854018350</Id>
+
+  <!-- The name of your plugin that will appear in the list. -->
+  <FriendlyName>Dragunov Scope (PSO-1) Recticle Pattern Overlay</FriendlyName>
+
+  <!-- The author name that you want to appear in the list. -->
+  <Author>Welcemir</Author>
+  
+  <!-- Optional tag that adds a tooltip to the plugin in-game. -->
+  <Tooltip>Replaces the camera and turret HUD overlay with the pattern range-finding reticle inspired by recticle of the Soviet PSO-1, introduced with the Dragunov Sniper rifle (SVD)</Tooltip>
+  
+  <!-- Optional tag that adds a plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+  <Description>Replaces ALL camera and turret HUD overlays with the pattern range-finding reticle inspired by recticle of the Soviet PSO-1, introduced with the Dragunov Sniper rifle (SVD).
+Thanks to Voxar for allowing me to use his script to achive this</Description>
+</PluginData>
