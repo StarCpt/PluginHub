@@ -8,12 +8,12 @@
     <Description>
         Move or hide vanilla HUD elements in an in-game editor.
 
-        Press Ctrl+Shift+H while playing to open the editor:
+        Press Ctrl+Shift+F9 while playing to open the editor:
         - Drag an element to move it
         - Right click to hide or show it
         - Arrow keys move by 1 px (Shift: 10 px)
         - R resets the element under the mouse, Shift+R resets everything
-        - Esc or Ctrl+Shift+H saves and closes
+        - Esc or Ctrl+Shift+F9 saves and closes
 
         Supported elements: block info panel, notifications, chat, hints / quest log, "blocks left" label and the HUD stat groups.
         The layout is saved in Storage\HudElementMover.xml and works with HUD mods.
@@ -23,5 +23,5 @@
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
-    <Commit>1ca1146b87119635c074554c27e5194b6eb06a37</Commit>
+    <Commit>d114e4ddff711129da9f4aa9e9b53b601a1c5464</Commit>
 </PluginData>

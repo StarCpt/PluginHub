@@ -23,5 +23,5 @@
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
     <Asset Name="AssetFolder" Path="Assets" />
-    <Commit>915a551fa2047db961ef5d1f01f25dbc5f31ab98</Commit>
+    <Commit>05d663fe2024416e39c8ab59333367c0c939b268</Commit>
 </PluginData>
