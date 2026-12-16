@@ -10,7 +10,7 @@
   <Description>
     A route planner for Sigma Draconis Expanse 2 (SDX2), built round Flip and Burn's N list. Pick a destination there, or send a saved GPS point from the terminal's GPS tab, and the Route Plan shows the route: distance, ETA, top speed, the water it burns and what is left on arrival, the burn, coast and brake timeline, the flip, sector borders crossed and detours round planets and moons. Set top speed, burn and brake for the whole route or for each leg, flip and burn or parabolic. Ctrl+M opens it; keys can be rebound.
 
-    It flies nothing and writes to no block: COPY GPS LIST puts the plan on the clipboard, for Flip and Burn, NAVOS or the Route Autopilot script.
+    It flies nothing and writes to no block: COPY GPS LIST puts the plan on the clipboard, for Flip and Burn, NAVOS or the Route Autopilot script (Steam Workshop: steamcommunity.com/sharedfiles/filedetails/?id=3857092110).
 
     With SDX2 System Map loaded too, the route is drawn on that map and the Route Plan opens on its full map.
 
