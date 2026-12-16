@@ -4,16 +4,18 @@
   <RepoId>GV-Server-Mods/GVK-ShipCamera</RepoId>
   <FriendlyName>Rover Camera</FriendlyName>
   <Author>GV Server Mods</Author>
-  <Tooltip>Third-person ship camera for planets: look up at aircraft without the camera jamming under your hull.</Tooltip>
+  <Tooltip>Third-person cockpit camera: look up past your hull, chase planes through loops, save cockpit profiles.</Tooltip>
   <Description>
-    Made for the GV: Deserts of Kharak server. While you pilot a cockpit in third person on a planet, the camera takes gravity as up and orbits the top of your grid, so the horizon stays level. In space, up is your ship's up. Look up and the camera swings down while the view tilts past your hull to the sky. Near the ground or a deck it stops above it instead of jamming under the hull.
+    Replaces the third-person cockpit camera. Rover type (default): on planets the horizon stays level and the camera orbits above your grid, stopping at the ground or a deck, never jammed under the hull, so you can look up at aircraft; it follows you through loops (Inverted view). Plane type: a chase camera on your ship's up, with roll lag, bank share and speed pull-back.
 
-    Press / to switch mouse modes. Free look on Alt: the mouse flies the ship as the camera sees it, even upside down, and Alt aims the camera. Mouse on camera: the mouse only aims the camera, as it always does in passenger seats. Alt + scroll zooms; the wheel alone stays with WeaponCore. WeaponCore aiming still works. First person, turrets and camera blocks keep the game's own camera.
+    Press / to cycle Free look on Alt, Mouse on camera and Vanilla. In Free look on Alt the mouse steers by the picture, even upside down (Camera-relative steering, Always On by default, which also suits flight assist mouse aim); hold Alt to look around. Alt + scroll zooms; the wheel alone stays with WeaponCore, whose aiming still works.
 
-    Tune every number under Settings in the plugin list. Report bugs at https://github.com/GV-Server-Mods/GVK-ShipCamera/issues
+    Save a camera profile to a cockpit's Custom Data with Save to this cockpit in Settings, or type it in. First person, turrets and camera blocks stay vanilla.
+
+    Made for GV: Deserts of Kharak; works on any server. Report bugs at https://github.com/GV-Server-Mods/GVK-ShipCamera/issues
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
-  <Commit>8d2c945c022f17e1d8157ccefc29e44b47d289cd</Commit>
+  <Commit>1ccf69f1f51bfe4cc252ba342da0f04ddd39947a</Commit>
 </PluginData>
