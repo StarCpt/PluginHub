@@ -6,17 +6,19 @@
   <Runtimes>CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
   <SourceDirectories><Directory>ClientPlugin</Directory></SourceDirectories>
-  <Commit>9e10beb38c3516249635d85fccf1328e8aa1e7e5</Commit>
+  <Commit>a15e4dcce5c264e49b794db8dc6c9651e8e1a9c5</Commit>
   <FriendlyName>LocalClock</FriendlyName>
   <Tooltip>See your PC's local time at the top of the screen while you play.</Tooltip>
   <Description>LocalClock shows your PC's local time at the top center of the screen while you're in a world. It starts with your Windows time format and shows seconds.
 
-In-game shortcuts
+Use the full HUD. The clock hides with the hidden or minimal HUD.
 
-Ctrl + Shift + F9
+In-game shortcuts (main keyboard, US layout)
+
+Ctrl + Shift + =
 Cycle through System, 12-hour (AM/PM), and 24-hour time.
 
-Ctrl + Shift + F10
+Ctrl + Shift + /
 Show or hide seconds.
 
 Your choices are saved automatically. Select System to follow your Windows time format again.</Description>
