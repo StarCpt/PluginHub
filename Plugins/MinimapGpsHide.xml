@@ -21,5 +21,5 @@ Config: Storage/MinimapGpsHide.cfg in the Space Engineers user data folder (Hide
   </SourceDirectories>
   <Hidden>false</Hidden>
   <Runtimes>CLR,CoreCLR,Mono</Runtimes>
-  <Commit>6d657bda9e6183f488a795b446419bc94ddec65b</Commit>
+  <Commit>63b178b8983a1a07f8054274cb519ce0a5fb39be</Commit>
 </PluginData>
