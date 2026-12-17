@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>83CF9B36-38B2-467F-92AB-527F74AB61D3</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>viktor-ferenczi/se-raytraced-audio</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Raytraced Audio</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>Viktor Ferenczi</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Path-traced binaural sound propagation: walls, doors and rooms shape what you hear</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>
+        Renders the game's 3D sounds with omg-audio, a real-time path-traced sound engine: rays from the listener find how sound gets from each source to your ears, through doorways, around corners and muffled through walls, with the reverb of the room you are in. Output is binaural, so use headphones.
+
+        The game's sound mode is honored: realistic mode keeps its vacuum and contact rules, only sound carried by air is traced.
+
+        Linux only for now.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <Runtimes>CoreCLR</Runtimes>
+
+    <Platforms>Linux</Platforms>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>16101771e4a312732edac9f1ce73eb250c4aef80</Commit>
+
+    <!-- The native engine, from a release made by .github/workflows/native-release.yml.
+         Copy these lines from the release notes; Pulsar checks the Sha256 and puts the
+         file into the plugin's Bin folder. -->
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.1.0/libraytraced_audio.so" Sha256="5cbc264b771155e34d9207c291855b0c0b6b2cf254d561d40b77ac7ac8fcf513" Placement="Bin" Platforms="Linux"/>
+
+</PluginData>
