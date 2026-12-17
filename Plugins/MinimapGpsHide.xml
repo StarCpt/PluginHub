@@ -4,7 +4,7 @@
   <RepoId>ur3ley/pulsar-minimap-gps-hide</RepoId>
   <FriendlyName>Minimap GPS Hide</FriendlyName>
   <Author>ur3ley</Author>
-  <Tooltip>Hides ordinary HUD GPS, remembers the H signal mode, and closes mod HUD windows (MiniMap global map, Rich HUD terminal, Text HUD menus/dialogs) on the first Escape without opening the vanilla menu.</Tooltip>
+  <Tooltip>Hides ordinary HUD GPS (unless "Show vanilla GPS markers" is enabled in the MiniMap fork), remembers the H signal mode, suppresses game camera/turret wheel zoom while the MiniMap global map is open, and closes mod HUD windows (MiniMap global map, Rich HUD terminal, Text HUD menus/dialogs) on the first Escape without opening the vanilla menu.</Tooltip>
   <Description>Minimap GPS Hide — a client-side Pulsar plugin that keeps the Space Engineers HUD clean and remembers your vanilla H signal mode.
 
 Why: ordinary vanilla HUD GPS markers duplicate the GPS drawn by our SE MiniMap (RADAR) — GPS Inbox &amp; Tracking Fork (Workshop 3857123420); this plugin hides them on the HUD while objectives/contracts stay vanilla and GPS stay on full-screen maps.
@@ -13,9 +13,11 @@ Features:
 - Hides ordinary vanilla HUD GPS markers.
 - Saves/restores the H signal mode (DefaultMode, FullDisplay, NoNames, Off).
 - First Escape closes mod HUD windows without opening the vanilla menu: MiniMap fork global map, Rich HUD Master terminal/RebindDialog, Text HUD API menus/dialogs.
+- Show vanilla GPS markers: the MiniMap fork (v1.5.59+) Player Menu toggle / /map vanillagps on|off arrives on mod message channel 85624360122 (bool; reflection fallback SaveDataBasic.ShowVanillaGps); while enabled ordinary vanilla HUD GPS are not hidden. Config fallback: HideMode=Never.
+- Wheel zoom suppression while the MiniMap fork global map is open (channel 85624360121 / UniverseMap.IsActive reflection): Harmony prefixes on MyCameraBlock/MyLargeTurretBase/MySearchlight ChangeZoom/ChangeZoomPrecise and MyThirdPersonSpectator.UpdateZoom.
 - Compatible with GPS Folders (SE-GpsFolders) and GPS Distance Helper - GPS Folders Compatible (3856912495); never edits GPS folders/descriptions.
 
-Config: Storage/MinimapGpsHide.cfg in the Space Engineers user data folder (HideMode, SignalDisplayMode). Client-side only. Log: [MinimapGpsHide].</Description>
+Config: Storage/MinimapGpsHide.cfg in the Space Engineers user data folder (HideMode=Always|OnlyWhenMapsVisible|Never, SignalDisplayMode). Client-side only. Log: [MinimapGpsHide].</Description>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
