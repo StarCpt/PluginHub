@@ -1,0 +1,23 @@
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>cc8f2fee-b439-4961-8721-3b8447ac2910</Id>
+  <RepoId>ElectricViper514/SE-LocalClock</RepoId>
+  <Author>ElectricViper</Author>
+  <Hidden>false</Hidden>
+  <Runtimes>CoreCLR</Runtimes>
+  <Platforms>Windows</Platforms>
+  <SourceDirectories><Directory>ClientPlugin</Directory></SourceDirectories>
+  <Commit>9e10beb38c3516249635d85fccf1328e8aa1e7e5</Commit>
+  <FriendlyName>LocalClock</FriendlyName>
+  <Tooltip>See your PC's local time at the top of the screen while you play.</Tooltip>
+  <Description>LocalClock shows your PC's local time at the top center of the screen while you're in a world. It starts with your Windows time format and shows seconds.
+
+In-game shortcuts
+
+Ctrl + Shift + F9
+Cycle through System, 12-hour (AM/PM), and 24-hour time.
+
+Ctrl + Shift + F10
+Show or hide seconds.
+
+Your choices are saved automatically. Select System to follow your Windows time format again.</Description>
+</PluginData>
