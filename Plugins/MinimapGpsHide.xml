@@ -4,7 +4,7 @@
   <RepoId>ur3ley/pulsar-minimap-gps-hide</RepoId>
   <FriendlyName>Minimap GPS Hide</FriendlyName>
   <Author>ur3ley</Author>
-  <Tooltip>Hides ordinary HUD GPS (unless "Show vanilla GPS markers" is enabled in the MiniMap fork), remembers the H signal mode, suppresses game camera/turret wheel zoom while the MiniMap global map is open, and closes mod HUD windows (MiniMap global map, Rich HUD terminal, Text HUD menus/dialogs) on the first Escape without opening the vanilla menu.</Tooltip>
+  <Tooltip>Hides ordinary HUD GPS (unless "Show vanilla GPS markers" is enabled in the MiniMap fork), remembers the H signal mode, suppresses game camera/turret wheel zoom and mouse camera/head/orbit/turret rotation while the MiniMap global map is open, and closes mod HUD windows (MiniMap global map, Rich HUD terminal, Text HUD menus/dialogs) on the first Escape without opening the vanilla menu.</Tooltip>
   <Description>Minimap GPS Hide — a client-side Pulsar plugin that keeps the Space Engineers HUD clean and remembers your vanilla H signal mode.
 
 Why: ordinary vanilla HUD GPS markers duplicate the GPS drawn by our SE MiniMap (RADAR) — GPS Inbox &amp; Tracking Fork (Workshop 3857123420); this plugin hides them on the HUD while objectives/contracts stay vanilla and GPS stay on full-screen maps.
@@ -15,6 +15,7 @@ Features:
 - First Escape closes mod HUD windows without opening the vanilla menu: MiniMap fork global map, Rich HUD Master terminal/RebindDialog, Text HUD API menus/dialogs.
 - Show vanilla GPS markers: the MiniMap fork (v1.5.59+) Player Menu toggle / /map vanillagps on|off arrives on mod message channel 85624360122 (bool; reflection fallback SaveDataBasic.ShowVanillaGps); while enabled ordinary vanilla HUD GPS are not hidden. Config fallback: HideMode=Never.
 - Wheel zoom suppression while the MiniMap fork global map is open (channel 85624360121 / UniverseMap.IsActive reflection): Harmony prefixes on MyCameraBlock/MyLargeTurretBase/MySearchlight ChangeZoom/ChangeZoomPrecise and MyThirdPersonSpectator.UpdateZoom.
+- Universal mouse camera/head/orbit/turret rotation lock under the open MiniMap global map (v1.7, for MiniMap fork v1.5.66+): Harmony postfixes on VRage.Input.MyInputExtensions.GetRotation/GetLookAroundRotation subtract only the mouse part while the map is open, covering third-person/orbit views in all seats (incl. DLC Jump Seat, foldable/passenger seats), character, camera blocks, turrets, searchlights and spectator; keyboard stays active. Handshake channels 85624360123/85624360124 prevent double subtraction with the mod's legacy fallback; older mod/plugin pairs stay safe.
 - Compatible with GPS Folders (SE-GpsFolders) and GPS Distance Helper - GPS Folders Compatible (3856912495); never edits GPS folders/descriptions.
 
 Config: Storage/MinimapGpsHide.cfg in the Space Engineers user data folder (HideMode=Always|OnlyWhenMapsVisible|Never, SignalDisplayMode). Client-side only. Log: [MinimapGpsHide].</Description>
@@ -23,5 +24,5 @@ Config: Storage/MinimapGpsHide.cfg in the Space Engineers user data folder (Hide
   </SourceDirectories>
   <Hidden>false</Hidden>
   <Runtimes>CLR,CoreCLR,Mono</Runtimes>
-  <Commit>63b178b8983a1a07f8054274cb519ce0a5fb39be</Commit>
+  <Commit>7fe42d6c3dff97302c9d7c0eb031829f31e1dafa</Commit>
 </PluginData>
