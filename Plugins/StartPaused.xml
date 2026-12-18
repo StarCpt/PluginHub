@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>9AB6750E-6DF4-4FB9-BBE0-8B326580734E</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>Ethrel/StartPaused</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Start Paused</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>Ethrel</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Pauses the game when a world finishes loading (Offline worlds only).</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Pauses the game as soon as a world finishes loading, so nothing happens to you while you are away from the keyboard during a long load.
+
+        Press Pause to resume. Only works in Offline worlds, because the game cannot pause other world types.
+    </Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>7f97de34deddeeb342366b92e362a315b4b05516</Commit>
+
+</PluginData>
