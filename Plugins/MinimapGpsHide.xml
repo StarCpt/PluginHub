@@ -4,12 +4,12 @@
   <RepoId>ur3ley/pulsar-minimap-gps-hide</RepoId>
   <FriendlyName>Minimap GPS Hide</FriendlyName>
   <Author>ur3ley</Author>
-  <Tooltip>Hides duplicate vanilla HUD GPS for the MiniMap fork, remembers H signal mode, and fixes Escape and map input.</Tooltip>
-  <Description>Minimap GPS Hide is a client-side Pulsar plugin for SE MiniMap (RADAR) — GPS Inbox and Tracking Fork (3857123420). It hides ordinary vanilla HUD GPS markers duplicating the fork's HUD radar and global map; objectives and contract GPS stay vanilla. The fork's "Show vanilla GPS markers" toggle (or HideMode=Never) turns hiding off. It also saves and restores the vanilla H signal mode, makes the first Escape close mod HUD windows (MiniMap global map, Rich HUD Master terminal, Text HUD API menus/dialogs) without opening the pause menu, and under the open MiniMap global map suppresses game wheel zoom and mouse-driven camera/head/orbit/turret rotation while keyboard and map controls keep working. Compatible with GPS Folders and GPS Distance Helper (never edits GPS folders or descriptions). Config: SpaceEngineers user data Storage/MinimapGpsHide.cfg (HideMode=Always|OnlyWhenMapsVisible|Never, SignalDisplayMode). Client-side only; log prefix [MinimapGpsHide].</Description>
+  <Tooltip>Hides duplicate vanilla HUD GPS, fixes Escape/map input, and sets Jump Drive targets.</Tooltip>
+  <Description>Minimap GPS Hide is a client-side Pulsar plugin for SE MiniMap (RADAR) — GPS Inbox and Tracking Fork (3857123420). It hides ordinary vanilla HUD GPS markers duplicating the fork's HUD/map; objectives and contract GPS stay vanilla. The fork's "Show vanilla GPS markers" toggle (or HideMode=Never) turns hiding off. It saves and restores the vanilla H signal mode, closes mod HUD windows (MiniMap global map, Rich HUD Master terminal, Text HUD API menus/dialogs) on first Escape without opening the pause menu, suppresses game wheel zoom and mouse-driven camera/head/orbit/turret rotation under the open map keeping keyboard and map controls working, and sets the INBOX-selected GPS as Jump Drive target. Compatible with GPS Folders and GPS Distance Helper (never edits GPS folders or descriptions). Config: SpaceEngineers user data Storage/MinimapGpsHide.cfg (HideMode=Always|OnlyWhenMapsVisible|Never, SignalDisplayMode). Client-side only; log prefix [MinimapGpsHide].</Description>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
   <Runtimes>CLR,CoreCLR,Mono</Runtimes>
-  <Commit>9c8b6bca142266a6174bb1f1fed0db8af649aa27</Commit>
+  <Commit>7764582ab34d8e9da8514b33800b64aaea1727e9</Commit>
 </PluginData>
