@@ -35,7 +35,7 @@
     <Platforms>Linux</Platforms>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>16101771e4a312732edac9f1ce73eb250c4aef80</Commit>
+    <Commit>2175402687c0054750ef6fd7cc572c80164455db</Commit>
 
     <!-- The native engine, from a release made by .github/workflows/native-release.yml.
          Copy these lines from the release notes; Pulsar checks the Sha256 and puts the
