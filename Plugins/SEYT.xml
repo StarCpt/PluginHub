@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>3dbbff01-812f-45c7-b68c-73884b8561c9</Id>
+    <RepoId>TucKnock/SEYT</RepoId>
+    <FriendlyName>SEYT — Space Engineers YouTube Theater</FriendlyName>
+    <Author>TucKnock</Author>
+    <Tooltip>Watch YouTube and browse the web on shared in-game cinema screens.</Tooltip>
+    <Description>Client plugin for the SEYT world mod (Steam Workshop item 3849732886). Requires Windows x64, Pulsar Legacy and Microsoft Edge WebView2 Evergreen Runtime. The interface follows the game language (Russian or English fallback). Eligible viewers can join a shared screen automatically when nearby. The world mod relays JPEG snapshots of the controller's browser viewport, its page address and scroll position. Visible signed-in content can be included, and sharing may continue after Esc while the browser remains open. For shared YouTube and supported public HTTPS video, each viewer loads the video from its host, which can see the viewer's IP address. Source and setup: https://github.com/TucKnock/SEYT</Description>
+    <Runtimes>CLR</Runtimes>
+    <Platforms>Windows</Platforms>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+    <NuGetReferences>
+        <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4022.49" />
+    </NuGetReferences>
+    <Asset Name="AudioScript" Path="ClientPlugin/LcdBrowserAudio.js" Sha256="d5fd66339800c632d409ce75b512720430282171467e15f0383e36e11abf2e2e" />
+    <Asset Name="BrowserExtensions" Path="Assets/BrowserExtensions/" />
+    <Commit>50bc12c3820a9245f70811418bcaf612f6f37711</Commit>
+</PluginData>
