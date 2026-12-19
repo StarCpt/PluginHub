@@ -13,6 +13,7 @@
     Only your own ship is read, on your PC. /hull lists the commands; /hull move places the panels.
 
     Bugs and requests: https://github.com/DrummDrumm/ProtogenDamageControl/issues
+    Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>

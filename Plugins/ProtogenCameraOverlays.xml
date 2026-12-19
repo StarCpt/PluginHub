@@ -15,6 +15,7 @@
     Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the SDX2 System Map's theme.
 
     Settings: Pulsar's Config button or Ctrl+Alt+O. Bugs: https://github.com/DrummDrumm/ProtogenCameraOverlays/issues
+    Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
