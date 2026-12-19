@@ -8,7 +8,7 @@
     <Description>
         Move or hide vanilla HUD elements in an in-game editor.
 
-        Press Ctrl+Shift+Plus (key name OemPlus) while playing to open the editor. The key can be changed in the Hotkey entry of Storage\HudElementMover.xml if another plugin uses the same combination:
+        Press Ctrl+Shift+Plus (key name OemPlus: the + key of the main keyboard, not the numpad) while playing to open the editor. The key can be changed in the Hotkey entry of Storage\HudElementMover.xml if another plugin uses the same combination:
         - Drag an element to move it
         - Right click to hide or show it
         - Arrow keys move by 1 px (Shift: 10 px)
@@ -23,5 +23,5 @@
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
-    <Commit>840b3c873e936292867feecdf635c99877a73bda</Commit>
+    <Commit>44b9964619a9c4686311c1ad7bef01a44f48ae43</Commit>
 </PluginData>
