@@ -15,6 +15,7 @@
     With SDX2 System Map loaded too, the route is drawn on that map and the Route Plan opens on its full map.
 
     Client side only. Needs the SDX2 Flip and Burn mod. Bugs: GitHub issues.
+    Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
