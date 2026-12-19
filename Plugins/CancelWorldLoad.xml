@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>F7101698-7E3E-4151-A352-288999BB11B4</Id>
+    <RepoId>LJS-dj/CancelWorldLoad</RepoId>
+    <FriendlyName>Cancel World Load</FriendlyName>
+    <Author>LJS-dj</Author>
+    <Tooltip>Clicked the wrong world? Hold Escape on the loading screen to go straight back to the main menu.</Tooltip>
+    <Description>
+        Clicked the wrong world? Hold Escape on the loading screen to cancel and go straight back to the main menu.
+
+        The load stops at the next safe point, also while waiting for a server or for terrain at the end. The world is not saved. Works for single player loads and server joins.
+
+        Settings (Plugins menu, Cancel World Load): cancel key with Ctrl/Alt/Shift, hold time (0 cancels on a tap), and the on-screen hint.
+    </Description>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+    <Commit>35b3dc287fe82ca37131bd9696f1ce3b238f803b</Commit>
+</PluginData>
