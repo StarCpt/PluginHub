@@ -31,5 +31,5 @@ Report bugs: https://github.com/scotlandsyard/SpaceEngineersPlugins/issues</Desc
     <Directory>Shared/Personality.cs</Directory>
     <Directory>Shared/PluginStorage.cs</Directory>
   </SourceDirectories>
-  <Commit>f9bc2f1bbc00ca815ab9862d18cafcfe1b6ae632</Commit>
+  <Commit>341d8fad966dea6031317e93ec436c776c200510</Commit>
 </PluginData>
