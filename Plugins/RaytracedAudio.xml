@@ -22,7 +22,7 @@
 
         The game's sound mode is honored: realistic mode keeps its vacuum and contact rules, only sound carried by air is traced.
 
-        Linux only for now.
+        Runs on Linux and Windows. Under Proton the game's xWMA sounds stay silent, with or without the plugin: Valve's Proton has no WMA decoder.
     </Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
@@ -30,16 +30,13 @@
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
-    <Runtimes>CoreCLR</Runtimes>
-
-    <Platforms>Linux</Platforms>
-
     <!-- The current plugin version's commit hash -->
-    <Commit>61d99ba2a707bc1b9ba0c4275a55e61a4ec1140b</Commit>
+    <Commit>0893dbb86364a9b8e8c3dccc26c2df5b1adfc00f</Commit>
 
     <!-- The native engine, from a release made by .github/workflows/native-release.yml.
          Copy these lines from the release notes; Pulsar checks the Sha256 and puts the
          file into the plugin's Bin folder. -->
-    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.4.0/libraytraced_audio.so" Sha256="09fd7cc9bb173efc8213d3293b5a4199272e9c890e18e7f4e52983a110346928" Placement="Bin" Platforms="Linux"/>
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.5.0/libraytraced_audio.so" Sha256="1eff96ed5640fc03803fbd85f3873e6a68830576bb91823a61a12fafc1469182" Placement="Bin" Platforms="Linux"/>
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.5.0/raytraced_audio.dll" Sha256="7fd4aa292593f756e507982edc7ad7bdfcafe10cff23739c946f5a3569e40eb1" Placement="Bin" Platforms="Windows;Proton"/>
 
 </PluginData>
