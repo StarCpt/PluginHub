@@ -35,11 +35,11 @@
     <Platforms>Linux</Platforms>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>2175402687c0054750ef6fd7cc572c80164455db</Commit>
+    <Commit>e2698ec11f4e5f59f56ec884b5665515e43c896b</Commit>
 
     <!-- The native engine, from a release made by .github/workflows/native-release.yml.
          Copy these lines from the release notes; Pulsar checks the Sha256 and puts the
          file into the plugin's Bin folder. -->
-    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.1.0/libraytraced_audio.so" Sha256="5cbc264b771155e34d9207c291855b0c0b6b2cf254d561d40b77ac7ac8fcf513" Placement="Bin" Platforms="Linux"/>
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.3.0/libraytraced_audio.so" Sha256="6dbe66330ce182321e19d549919d6396981b373b7c33aa1973878f518d3502b9" Placement="Bin" Platforms="Linux"/>
 
 </PluginData>
