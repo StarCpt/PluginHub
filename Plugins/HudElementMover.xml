@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>0a85b40c-7ee1-458f-ac52-ffef96565912</Id>
+    <RepoId>theScriptHD/HudElementMover</RepoId>
+    <FriendlyName>HUD Element Mover</FriendlyName>
+    <Author>theScriptHD</Author>
+    <Tooltip>Move or hide vanilla HUD elements with a drag and drop editor.</Tooltip>
+    <Description>
+        Move or hide vanilla HUD elements in an in-game editor.
+
+        Press Ctrl+Shift+\ (key name OemPipe, "^" on German layouts) while playing to open the editor. The key can be changed in Storage\HudElementMover.xml:
+        - Drag an element to move it
+        - Right click to hide or show it
+        - Arrow keys move by 1 px (Shift: 10 px)
+        - R resets the element under the mouse, Shift+R resets everything
+        - Esc or the hotkey saves and closes
+
+        Supported elements: block info panel, notifications, chat, hints / quest log, "blocks left" label and the HUD stat groups.
+        The layout is saved in Storage\HudElementMover.xml and works with HUD mods.
+
+        Client side only, works on any server.
+    </Description>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+    <Commit>28a8aa7df25d5d592b25e900a5763555087e5c9f</Commit>
+</PluginData>
