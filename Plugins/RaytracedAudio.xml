@@ -23,6 +23,8 @@
         The game's sound mode is honored: realistic mode keeps its vacuum and contact rules, only sound carried by air is traced.
 
         Runs on Linux and Windows. Under Proton the game's xWMA sounds stay silent, with or without the plugin: Valve's Proton has no WMA decoder.
+
+        By default the early rays are traced on the graphics card (Vulkan on Linux, Direct3D 12 on Windows). Without a usable GPU the trace stays on the CPU.
     </Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
@@ -31,12 +33,12 @@
     </SourceDirectories>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>0893dbb86364a9b8e8c3dccc26c2df5b1adfc00f</Commit>
+    <Commit>94282750dad08eaedacddf64324b232864712a68</Commit>
 
     <!-- The native engine, from a release made by .github/workflows/native-release.yml.
          Copy these lines from the release notes; Pulsar checks the Sha256 and puts the
          file into the plugin's Bin folder. -->
-    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.5.0/libraytraced_audio.so" Sha256="1eff96ed5640fc03803fbd85f3873e6a68830576bb91823a61a12fafc1469182" Placement="Bin" Platforms="Linux"/>
-    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.5.0/raytraced_audio.dll" Sha256="7fd4aa292593f756e507982edc7ad7bdfcafe10cff23739c946f5a3569e40eb1" Placement="Bin" Platforms="Windows;Proton"/>
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.6.0/libraytraced_audio.so" Sha256="b34df084fb4d0d4b3943d814d5e0fb99c3a0f65bb59213e29b41fab51656f96f" Placement="Bin" Platforms="Linux"/>
+    <Asset Name="Native" Url="https://github.com/viktor-ferenczi/se-raytraced-audio/releases/download/native-0.6.0/raytraced_audio.dll" Sha256="dfe3f15bfca144031813b23c8caeedeb092228d1c17470e282083ed3bf934112" Placement="Bin" Platforms="Windows;Proton"/>
 
 </PluginData>
