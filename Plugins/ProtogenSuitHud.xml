@@ -13,11 +13,12 @@
     Ctrl+Alt+' opens the settings, where the keys can be changed. Hold Ctrl+Alt for a mouse cursor: click tabs and switches, drag the panel, mouse wheel to resize it.
 
     Client side only: nothing extra is sent to the server. Bugs: https://github.com/DrummDrumm/ProtogenSuitHud/issues
+    Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
   </Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
-  <Commit>97e821a9bcfdd148b9a1e04403ae0eda6bd87653</Commit>
+  <Commit>a4b74f53c8cd368e7edb54e4de365c37e72f7976</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
