@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>63b479fb-6743-4696-a750-09fb01f12e9f</Id>
+  <RepoId>redinfernal777/optimizer</RepoId>
+  <FriendlyName>Optimizer</FriendlyName>
+  <Author>redinfernal777</Author>
+  <Tooltip>Better sim speed and less network traffic for builds with many rotors, hinges and pistons</Tooltip>
+  <Description>Optimizer lowers the physics and network cost of mechs and other builds with many rotors, hinges and pistons.
+- Lighter physics solver settings and no collisions between parts of the same mech
+- Fewer network updates for subgrids and for joint velocities set by scripts (host)
+- Built-in profiler: type /optimizer profile in chat to see what slows your world down
+Settings: %AppData%\SpaceEngineers\Optimizer.ini (created with tested defaults).</Description>
+  <SourceDirectories>
+    <Directory>Source</Directory>
+  </SourceDirectories>
+  <Commit>5104beb759b354780c1fadc838760a0dcfb36ec6</Commit>
+</PluginData>
