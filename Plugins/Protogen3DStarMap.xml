@@ -17,7 +17,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>26b593c99a487ac5b13812a9cb4fd44f655e7513</Commit>
+  <Commit>75aaadd4162169462dd8bd04546db86517d87b93</Commit>
   <!-- CLR = Pulsar Legacy (.NET Framework 4.8), CoreCLR = Pulsar Interim (.NET 10). -->
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
