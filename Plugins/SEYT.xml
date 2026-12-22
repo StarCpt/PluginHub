@@ -16,5 +16,5 @@
     </NuGetReferences>
     <Asset Name="AudioScript" Path="ClientPlugin/LcdBrowserAudio.js" Sha256="d5fd66339800c632d409ce75b512720430282171467e15f0383e36e11abf2e2e" />
     <Asset Name="BrowserExtensions" Path="Assets/BrowserExtensions/" />
-    <Commit>50bc12c3820a9245f70811418bcaf612f6f37711</Commit>
+    <Commit>8a07ddda3bc67e0bd1e579c20dfd67b16db528f1</Commit>
 </PluginData>
