@@ -20,7 +20,7 @@
     <Directory>Shared</Directory>
     <Directory>Api</Directory>
   </SourceDirectories>
-  <Commit>9018578dd5dab5e0710ff8d53bf4feedbe243165</Commit>
+  <Commit>a0f6263ce813933087878a53dd032f83f2fce4c9</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
