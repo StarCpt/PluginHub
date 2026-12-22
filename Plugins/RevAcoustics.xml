@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/RevAcoustics</Id>
+  <FriendlyName>Rev Acoustics</FriendlyName>
+  <Author>Revale</Author>
+  <GroupId>RevAcoustics</GroupId>
+  <Commit>866e330698f32a18b48c4db1492edb20af305644</Commit>
+  <SourceDirectories>
+    <Directory>src</Directory>
+  </SourceDirectories>
+  <Asset Name="AssetFolder" Path="assets/" />
+  <NuGetReferences>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+  </NuGetReferences>
+  <Tooltip>Realistic Sound 2.0 + XAudio2 2.9 DSP suite: air-absorption LPF, tiered outdoor wet tails, canyon FXEcho slapback, directional cones, blast ducking, room/cave reverb, bulkhead muffling, Doppler, and hull groaning.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Rev Acoustics v0.2.1 — Realistic Sound 2.0 + XAudio2 2.9 DSP Suite for Space Engineers 1 (client-side audio only).
+
+Adds ISO 9613-1 weather-aware distance air-absorption LPF with cue-range carry boost, tiered outdoor distant-tail FXReverb aux buses (Mid/Far), canyon FXEcho slapback, directional thruster/weapon radiation cones, arrival-aligned blast ducking + concussion LPF, geometry-driven room/cave FXReverb, cross-bulkhead &amp; underwater muffling, speed-of-sound delay &amp; Doppler, vacuum boot bone-conduction, and CC0 metallic submarine hull stress groaning.
+
+Chat: /ra help.
+Repo &amp; issues: https://github.com/revale08-svg/RevAcoustics</Description>
+  <Runtimes>CLR;NETFramework</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
