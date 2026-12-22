@@ -6,16 +6,16 @@
   <Tooltip>See your ship's layout and spot damaged or missing blocks.</Tooltip>
   <Description>Marigold adds a ship and station display to your HUD. To track missing blocks, first save a baseline of what your ship should look like.
 
-Sit in your main cockpit and type /mg capture in chat. Or type /mg ui, open Baselines, and click Capture this ship twice to confirm. Capture saves the blocks that are present now. If parts are already missing, choose Import blueprint under Baselines to use the complete design.
+Sit in your main cockpit and type /mg capture in chat. You can also open /mg ui, choose Ship, then click Capture this ship twice to confirm. Capture records the blocks present now. If parts are already missing, choose Ship → Import blueprint to use the complete design.
 
-Choose HD Wireframe or Textured Ship, with CPU and GPU rendering options for Textured Ship. Filter by system or damage state, and add health bars for ship systems, individual blocks or terminal groups.
+Choose a wireframe, textured or monochrome view. Filter by system or damage state. Add health bars for systems, individual blocks or terminal groups.
 
-Open Arrange HUD to drag and resize your display and bars. Save a layout for this ship, set a default or share it with another player. Supports Pulsar Legacy and Interim.</Description>
+Use Arrange HUD to move and resize the display and bars. Save a default layout, a layout for one ship or a separate combat layout. Supports Pulsar Legacy and Interim on Windows and Proton.</Description>
   <SourceDirectories>
     <Directory>src/Marigold.Plugin</Directory>
   </SourceDirectories>
   <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
   <RepoId>Taeleus/Marigold</RepoId>
-  <Commit>99597f28dc1a13b4b3e968b884e129d543397c29</Commit>
+  <Commit>e0b228d1e09c57cbfcf43319f854ed8b2f6bb380</Commit>
 </PluginData>
