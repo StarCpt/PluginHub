@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/Tidewright</Id>
+  <FriendlyName>Tidewright</FriendlyName>
+  <Author>Revale &amp; ToothlessOneX</Author>
+  <GroupId>Tidewright</GroupId>
+  <Commit>bcd7ebb8ea887540f84829067c5b35fa365e18b5</Commit>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+    <Directory>WaterCore</Directory>
+  </SourceDirectories>
+  <Asset Name="AssetFolder" Path="WaterCore/" />
+  <NuGetReferences>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+  </NuGetReferences>
+  <Tooltip>Planetary oceans, lakes, rivers, GPU Fourier waves, volumetric underwater optics, hull buoyancy, submarines, and full WaterModAPI v22 gameplay by Revale &amp; ToothlessOneX.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Tidewright v0.2.27 — Developed by Revale &amp; ToothlessOneX.
+
+Full planetary ocean, multi-elevation lake, and flowing river simulation with GPU Fourier waves, live voxel-conforming shorelines, volumetric underwater god rays, caustics, Snell's window refraction, underwater XAudio2 sound muffling, and displacement hull buoyancy.
+
+Includes full 35-delegate WaterModAPI v22 (channel 50271) compatibility for 3rd-party Workshop mods, vanilla O2/H2 gas-tank submarine ballast, Data/WaterConfig.xml block/weapon rules, crush depth &amp; breath hold, 60 Hz water-impact damage, floating items, and /water config / cob / depth.
+
+Repo &amp; issues: https://github.com/revale08-svg/Tidewright</Description>
+  <Runtimes>CLR;NETFramework</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
