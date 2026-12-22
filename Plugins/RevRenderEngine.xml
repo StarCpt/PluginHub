@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/RevRenderEngine</Id>
+  <FriendlyName>Rev RenderEngine</FriendlyName>
+  <Author>Revale</Author>
+  <GroupId>RevRenderEngine</GroupId>
+  <Commit>c1b597b303930cdfa28476aef53d341f761a6e75</Commit>
+  <SourceDirectories>
+    <Directory>src</Directory>
+  </SourceDirectories>
+  <Asset Name="AssetFolder" Path="shaders/" />
+  <NuGetReferences>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+  </NuGetReferences>
+  <Tooltip>Direct3D 11 rendering &amp; VRAM engine upgrades for Space Engineers 1: terrain micro-normals, multi-planet GPU virtualization, XeGTAO, CMAA2, SSILVB/SSR, sealed-room lighting, eclipses, TAAU/RCAS, and HDR starfield.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Rev RenderEngine v0.9.4 — Standalone Direct3D 11 rendering and VRAM optimization plugin for Space Engineers 1.
+
+Includes analytical 3D voxel rock/scree micro-normals &amp; daytime sky bounce, Active-Horizon Full-2048 multi-planet GPU virtualization, DXGI VRAM budget overcommit fix &amp; 1 Hz governor, Triplanar VoxelMaterials[255] &amp; NORMALMAP_GLOSS sRGB fixes, sealed-room interior lights, analytical eclipses, tiled spotlights, XeGTAO, CMAA2, SSILVB + Hi-Z SSR, GGX EnvProbes, adaptive CSM, TAAU + RCAS, orbital atmosphere polish, and HDR starfield.
+
+Chat: /rre status|vram|help.
+Repo &amp; issues: https://github.com/revale08-svg/RevRenderEngine</Description>
+  <Runtimes>CLR;NETFramework</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
