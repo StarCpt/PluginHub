@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/RevWeather</Id>
+  <FriendlyName>Rev Weather</FriendlyName>
+  <Author>Revale</Author>
+  <GroupId>RevWeather</GroupId>
+  <Commit>6ded4c001254cc236da15541ae34220a2485eb66</Commit>
+  <SourceDirectories>
+    <Directory>ClientPlugin/src</Directory>
+  </SourceDirectories>
+  <Asset Name="AssetFolder" Path="ClientPlugin/" />
+  <NuGetReferences>
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
+  </NuGetReferences>
+  <Tooltip>Unified weather overhaul: PBR wet/snow coatings, volumetric clouds &amp; HDR sun, Aurora Borealis, cloud-preserving rain fog, GPU precipitation, lightning, 3D glass/visor drops, thunder, sonic booms, and synoptic forecasts.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Rev Weather v0.5.28 — Unified weather overhaul for Space Engineers 1.
+
+Adds pre-lighting PBR rain/snow/dust/ash surface coatings, crisp multi-octave spherical volumetric clouds &amp; HDR sun/godrays, clear-sky aerial perspective, cloud-preserving rain fog, pole-locked Aurora Borealis (adapted from Viktor Ferenczi's MIT-licensed se-aurora; auto-yields if installed), shelter-aware fog &amp; two-tier GPU precipitation, forked HDR lightning, 3D glass &amp; visor drops, thunder, transonic vapor cones &amp; sonic booms, volumetric ship spotlights, and synoptic weather scheduling.
+
+Chat: /rw help.
+Repo &amp; issues: https://github.com/revale08-svg/RevWeather</Description>
+  <Runtimes>CLR;NETFramework</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
