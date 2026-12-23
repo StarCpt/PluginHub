@@ -11,11 +11,11 @@
   <Description>Align the hologram of a projector directly in the world, without the sliders in the terminal.
 
 On foot, with no block in hand:
-- H: start or finish, uses the projector you aim at or the closest one
+- \ (US keyboard) or ^ (German keyboard): start or finish, uses the projector you aim at or the closest one. The key can be changed in HologramAligner.cfg
 - Block rotation keys: rotate by 90 degrees
 - Mouse wheel: move along the view direction, with Shift by 5 blocks
 
-You can walk around while aligning. The hologram rotates around its center. Access to the projector is required. Client side only, it changes the same settings as the sliders.
+You can walk around while aligning, on servers within about 15 m of the grid. The hologram rotates around its center. Access to the projector is required. Client side only, it changes the same settings as the sliders.
 
 Multigrid Projector has a similar function, Align Projection in the terminal. This plugin is for those who only want the alignment, started with a single key.</Description>
 
@@ -23,5 +23,5 @@ Multigrid Projector has a similar function, Align Projection in the terminal. Th
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
 
-  <Commit>aee65f57c8c7faa09f992ffa8ed1c0af1aa99eb9</Commit>
+  <Commit>2ee0dce0acd030dbdd681176592fe116e7c36961</Commit>
 </PluginData>
