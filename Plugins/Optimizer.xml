@@ -9,9 +9,9 @@
 - Lighter physics solver settings and no collisions between parts of the same mech
 - Fewer network updates for subgrids and for joint velocities set by scripts (host)
 - Built-in profiler: type /optimizer profile in chat to see what slows your world down
-Settings: %AppData%\SpaceEngineers\Optimizer.ini (created with tested defaults).</Description>
+Settings: Optimizer.ini in the game's user data folder (created with tested defaults).</Description>
   <SourceDirectories>
     <Directory>Source</Directory>
   </SourceDirectories>
-  <Commit>5104beb759b354780c1fadc838760a0dcfb36ec6</Commit>
+  <Commit>e38f94ab6054c41683cf8fb5299494634e972ed1</Commit>
 </PluginData>
