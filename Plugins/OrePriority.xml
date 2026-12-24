@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>3526195e-3119-4cba-8756-f4b93aff6f43</Id>
+  <RepoId>Mekitoku/OrePriority</RepoId>
+
+  <FriendlyName>Ore Priority</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>Choose up to two ores per refinery that are refined first. Servers also need a script in a programmable block.</Tooltip>
+  <Description>Adds two drop-down lists to the terminal of every refinery. The refinery works on the chosen ores first as long as they are available, then on all others.
+
+- Every refinery has its own setting, several selected ones can be changed together
+- Wanted ore is refilled from the conveyor network and moved to the first slot
+- The setting is stored in the Custom Data of the refinery
+
+In single player and as host the plugin sorts the ores itself. On other servers it only changes the setting: there a programmable block has to run this script, one per ship or station:
+https://github.com/Mekitoku/OrePriority/blob/main/Script/Script.cs
+
+Containers with [X] in their name are left out by the plugin and the script.</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+    <Directory>Shared</Directory>
+  </SourceDirectories>
+
+  <Commit>431359eb476bb2aed4a4c39812dcd179a92dfe08</Commit>
+</PluginData>
