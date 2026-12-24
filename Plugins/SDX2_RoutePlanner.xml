@@ -12,7 +12,7 @@
 
     It flies nothing and writes to no block: COPY GPS LIST puts the plan on the clipboard, for Flip and Burn, NAVOS or the Route Autopilot script (Steam Workshop: steamcommunity.com/sharedfiles/filedetails/?id=3857092110).
 
-    With SDX2 System Map loaded too, the route is drawn on that map and the Route Plan opens on its full map.
+    With the 3D Star Map plugin loaded too, the route is drawn on that map and the Route Plan opens on its full map. The Route Plan and flight info can also have windows on a second monitor (off by default).
 
     Client side only. Needs the SDX2 Flip and Burn mod. Bugs: GitHub issues.
     Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
@@ -21,7 +21,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>316f03885edff29d1d979ca17b5cb877582b1c2a</Commit>
+  <Commit>0b79c0eb95151b252fa6f2e4d7a61cbc0264fede</Commit>
   <!-- CLR = Pulsar Legacy (.NET Framework 4.8), CoreCLR = Pulsar Interim (.NET 10). -->
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>

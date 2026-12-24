@@ -10,6 +10,8 @@
 
     Shows the camera's name, zoom and the range to a target your ship has already locked. Forward cameras get a crosshair tied to your fixed railguns and their ready state. The target window shows your weapons' state, ammo, heat, fire control, painted point and railgun aim. In third person a marker shows the nose. It never aims or fires anything and shows no lead point.
 
+    While flying, two HUD strips show weapon status and ammo totals (on by default; switch them off in the settings). Target View, Weapon Status and Ammo on Board can also have windows on a second monitor (off by default).
+
     With the Camera Panning mod, controller zoom works, and the mod obeys each camera's "Enable panning" checkbox in the terminal.
 
     Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the SDX2 System Map's theme.
@@ -21,7 +23,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>fa133aa801bfcc70b7ef3a032595d093a973c654</Commit>
+  <Commit>85c5b834cff6183276a9b82408e0aeb7102bba6b</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
 </PluginData>
