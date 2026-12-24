@@ -4,23 +4,24 @@
   <FriendlyName>Rev RenderEngine</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevRenderEngine</GroupId>
-  <Commit>c1b597b303930cdfa28476aef53d341f761a6e75</Commit>
+  <Commit>af9d304eaf143fc20323bf3b7d1619d261bff364</Commit>
+  <DependencyIds>
+    <Id>revale08-svg/RevRenderBus</Id>
+  </DependencyIds>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
   <Asset Name="AssetFolder" Path="shaders/" />
-  <NuGetReferences>
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
-  </NuGetReferences>
-  <Tooltip>Direct3D 11 rendering &amp; VRAM engine upgrades for Space Engineers 1: terrain micro-normals, multi-planet GPU virtualization, XeGTAO, CMAA2, SSILVB/SSR, sealed-room lighting, eclipses, TAAU/RCAS, and HDR starfield.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Tooltip>Direct3D 11 rendering &amp; VRAM engine upgrades for Space Engineers 1: multi-planet GPU virtualization, XeGTAO, CMAA2, SSILVB/SSR, sealed-room lighting, eclipses, adaptive CSM, TAAU/RCAS, and HDR starfield.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev RenderEngine v0.9.4 — Standalone Direct3D 11 rendering and VRAM optimization plugin for Space Engineers 1.
+Rev RenderEngine â€” Direct3D 11 rendering and VRAM optimization plugin for Space Engineers 1. Requires Rev RenderBus (enabled automatically via DependencyIds).
 
-Includes analytical 3D voxel rock/scree micro-normals &amp; daytime sky bounce, Active-Horizon Full-2048 multi-planet GPU virtualization, DXGI VRAM budget overcommit fix &amp; 1 Hz governor, Triplanar VoxelMaterials[255] &amp; NORMALMAP_GLOSS sRGB fixes, sealed-room interior lights, analytical eclipses, tiled spotlights, XeGTAO, CMAA2, SSILVB + Hi-Z SSR, GGX EnvProbes, adaptive CSM, TAAU + RCAS, orbital atmosphere polish, and HDR starfield.
+Includes Active-Horizon Full-2048 multi-planet GPU virtualization, DXGI VRAM budget overcommit fix &amp; 1 Hz closed-loop pressure governor, Triplanar VoxelMaterials[255] &amp; NORMALMAP_GLOSS sRGB fixes, zero-bleed sealed-room interior lights, analytical planetary eclipses, tiled spotlights, XeGTAO + bent normals, CMAA2, half-res SSILVB + Hi-Z SSR, GGX EnvProbes, adaptive CSM, native-HUD TAAU + RCAS (detects and yields cleanly to SE-DLSS), orbital atmosphere polish, HDR Milky Way + Planck starfield, and on-disk SHA-256 DXBC shader cache.
 
-Chat: /rre status|vram|help.
-Repo &amp; issues: https://github.com/revale08-svg/RevRenderEngine</Description>
-  <Runtimes>CLR;NETFramework</Runtimes>
+Local files under &lt;UserDataPath&gt;\RevRenderEngine\ (respecting -appdata): RevRenderEngine.log, RevRenderEngine.cfg, dds-canon-v1.cache, and ShaderCache\.
+
+Chat: /rre status|vram|help.</Description>
+  <Runtimes>CLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
