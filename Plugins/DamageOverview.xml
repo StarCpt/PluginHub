@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>6d650950-9fe0-435c-b673-3e9117a91d69</Id>
+  <RepoId>Mekitoku/DamageOverview</RepoId>
+
+  <FriendlyName>Damage Overview</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>Lists the damaged and destroyed blocks of your ship on the right side of the HUD.</Tooltip>
+  <Description>A simple text list on the right side of the HUD with the damage of your ship. It needs no setup and is only visible while something is damaged.
+
+- Red: destroyed, or torn off with a part of the ship
+- Orange: still there, but too damaged to work
+- Yellow: damaged, with the remaining integrity
+- Armor is only counted, in the last line
+- Blocks that you grind down are not listed, rebuilt blocks leave the list
+- On foot the list stays visible near the ship, for repairs
+
+Scroll Lock turns the list on and off, Shift + Scroll Lock forgets the destroyed blocks. The key can be changed in DamageOverview.cfg in the SpaceEngineers folder in AppData.
+
+Destroyed blocks are known from the moment you first sat in the ship. Client side only, nothing is changed on the blocks or the server.</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Runtimes>CLR</Runtimes>
+
+  <Commit>dbc1f91a1a0d68190b5e0e1e71d3e5043ace6b79</Commit>
+</PluginData>
