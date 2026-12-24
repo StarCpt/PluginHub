@@ -4,23 +4,31 @@
   <FriendlyName>Rev Weather</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevWeather</GroupId>
-  <Commit>6ded4c001254cc236da15541ae34220a2485eb66</Commit>
+  <Commit>2436d9d10cb36dd1f2ab436718c28666a453154e</Commit>
   <SourceDirectories>
     <Directory>ClientPlugin/src</Directory>
   </SourceDirectories>
+  <DependencyIds>
+    <Id>revale08-svg/RevRenderBus</Id>
+  </DependencyIds>
   <Asset Name="AssetFolder" Path="ClientPlugin/" />
-  <NuGetReferences>
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
-  </NuGetReferences>
-  <Tooltip>Unified weather overhaul: PBR wet/snow coatings, volumetric clouds &amp; HDR sun, Aurora Borealis, cloud-preserving rain fog, GPU precipitation, lightning, 3D glass/visor drops, thunder, sonic booms, and synoptic forecasts.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Tooltip>Modern DX11 weather &amp; atmosphere overhaul: 3D volumetric clouds, HDR sun/godrays, Aurora Borealis (MIT port of se-aurora), rain/snow coatings, shelter-aware fog, lightning, glass/visor drops, sonic booms, and volumetric ship spotlights.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev Weather v0.5.28 — Unified weather overhaul for Space Engineers 1.
+Rev Weather â€” Unified DX11 weather, atmosphere, and lighting overhaul for Space Engineers 1 (Pulsar client + optional Torch server companion).
 
-Adds pre-lighting PBR rain/snow/dust/ash surface coatings, crisp multi-octave spherical volumetric clouds &amp; HDR sun/godrays, clear-sky aerial perspective, cloud-preserving rain fog, pole-locked Aurora Borealis (adapted from Viktor Ferenczi's MIT-licensed se-aurora; auto-yields if installed), shelter-aware fog &amp; two-tier GPU precipitation, forked HDR lightning, 3D glass &amp; visor drops, thunder, transonic vapor cones &amp; sonic booms, volumetric ship spotlights, and synoptic weather scheduling.
+Requires Rev RenderBus (enabled automatically via DependencyIds).
 
-Chat: /rw help.
-Repo &amp; issues: https://github.com/revale08-svg/RevWeather</Description>
-  <Runtimes>CLR;NETFramework</Runtimes>
+Features:
+- Spherical 3D volumetric cloud decks, HDR atmospheric sun &amp; god rays, and pole-locked Aurora Borealis (MIT port of Viktor Ferenczi's se-aurora; auto-yields if standalone se-aurora is loaded)
+- Pre-lighting surface rain wetness, puddles, ripples, and snow/frost coatings; shelter-aware atmospheric fog, precipitation, forked HDR lightning, 3D glass &amp; helmet visor raindrops, speed-of-sound thunder, and transonic vapor cones &amp; sonic booms
+- Shadowed volumetric ship spotlights (on multiplayer servers without the Torch companion, vanilla spotlight Radius controls stay active for vanilla sync)
+- Optional synoptic weather scheduling (per-world ForecastSchedule.xml) and Aerodynamic Physics (571920453) wind bridge (MP clients gate wind override on server support)
+- Optional gameplay feature (OFF by default): EnableRealisticTemperature in RevWeather.cfg lowers outdoor temperatures for altitude, latitude, water, and snow/ice (affects outdoor farm plots and suit energy when enabled)
+
+Local files under &lt;UserDataPath&gt;\RevWeather\ (respecting -appdata): RevWeather.cfg, RevWeather.log, ForecastSchedule.xml, Forecasts\, and ShaderCache\.
+
+Chat commands: /rw (status), /rw help.</Description>
+  <Runtimes>CLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
