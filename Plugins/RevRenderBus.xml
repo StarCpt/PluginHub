@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/RevRenderBus</Id>
+  <FriendlyName>Rev RenderBus</FriendlyName>
+  <Author>Revale</Author>
+  <GroupId>RevRenderBus</GroupId>
+  <Commit>20467827cda6fdf9ca43af645bb090004d469577</Commit>
+  <SourceDirectories>
+    <Directory>src</Directory>
+  </SourceDirectories>
+  <Tooltip>Shared VRage.Render11 draw-path bus: ordered shader patches, reserved GPU slots, and shared scene/depth copies for multi-plugin DX11 compatibility.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Rev RenderBus â€” Shared Direct3D 11 renderer bus for Space Engineers 1.
+
+Provides ordered multi-plugin shader patch composition, reserved GPU texture/cbuffer slot management, shared scene and depth copies, shader safety guards, GPU breadcrumbs, device-lifetime management, and optional upscaler/Anomaly interop.
+
+Required shared host dependency for Rev RenderEngine, Rev Weather, and Tidewright.
+
+Local files under &lt;UserDataPath&gt;\RevRenderBus\ (respecting -appdata):
+- RevRenderBus.log (diagnostic log)
+- Shaders\ (temporary flattened copies of patched game shaders, cleared automatically at startup)
+
+Type /renderbus in chat to inspect active passes, reserved slots, and shared resources.</Description>
+  <Runtimes>CLR</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
