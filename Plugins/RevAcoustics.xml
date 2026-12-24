@@ -4,23 +4,28 @@
   <FriendlyName>Rev Acoustics</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevAcoustics</GroupId>
-  <Commit>866e330698f32a18b48c4db1492edb20af305644</Commit>
+  <Commit>4704ca72824b308032874bb5d329422f0a1b3c6a</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
   <Asset Name="AssetFolder" Path="assets/" />
-  <NuGetReferences>
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
-  </NuGetReferences>
-  <Tooltip>Realistic Sound 2.0 + XAudio2 2.9 DSP suite: air-absorption LPF, tiered outdoor wet tails, canyon FXEcho slapback, directional cones, blast ducking, room/cave reverb, bulkhead muffling, Doppler, and hull groaning.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Tooltip>Realistic Sound 2.0 + Tier-1 shooter XAudio2_9 suite: distance air-absorption LPF, tiered outdoor wet tails, canyon FXEcho, directional cones, blast ducking, room reverb, bulkhead muffling, Doppler, speed-of-sound delay, bone-conduction, and CC0 hull stress groaning.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev Acoustics v0.2.1 — Realistic Sound 2.0 + XAudio2 2.9 DSP Suite for Space Engineers 1 (client-side audio only).
+Rev Acoustics â€” Realistic Sound 2.0 client audio engine for Space Engineers 1.
 
-Adds ISO 9613-1 weather-aware distance air-absorption LPF with cue-range carry boost, tiered outdoor distant-tail FXReverb aux buses (Mid/Far), canyon FXEcho slapback, directional thruster/weapon radiation cones, arrival-aligned blast ducking + concussion LPF, geometry-driven room/cave FXReverb, cross-bulkhead &amp; underwater muffling, speed-of-sound delay &amp; Doppler, vacuum boot bone-conduction, and CC0 metallic submarine hull stress groaning.
+Enhances Space Engineers' native XAudio2 audio pipeline with:
+- Dynamic room-volume FXReverb submix (cockpit, corridor, hangar, mega-hangar, cave) and cross-bulkhead biquad muffling
+- Tiered outdoor distant weapon/explosion wet tails, canyon FXEcho slapback, distance air-absorption LPF, directional cones, and blast ducking
+- Temperature/composition-scaled speed-of-sound arrival delay with unclamped air-relative Doppler
+- Vacuum boot bone-conduction impact thump and metallic ship hull stress groaning (all 4 audio cues verified CC0 1.0 Public Domain from the USC Sound Effect Archive)
+- Optional integration with Rev EngineCore (shared grid enclosure), Rev Weather (storm/wind), and Tidewright (underwater filter yield)
 
-Chat: /ra help.
-Repo &amp; issues: https://github.com/revale08-svg/RevAcoustics</Description>
-  <Runtimes>CLR;NETFramework</Runtimes>
+Local files under &lt;UserDataPath&gt;\RevAcoustics\ (respecting -appdata): RevAcoustics.cfg and RevAcoustics.log.
+
+Compatibility note: Choose either Rev Acoustics or Raytraced Audio (Raytraced Audio mutes the native 3D voices that Rev Acoustics processes).
+
+Chat commands: /ra (status), /ra on|off, /ra reload.</Description>
+  <Runtimes>CLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
