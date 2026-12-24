@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>e7619111-2254-4bb6-8029-576c362bb49d</Id>
+  <RepoId>Mekitoku/ShipInfo</RepoId>
+
+  <FriendlyName>Ship Info</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>Shows the mass and block counts of the current ship only on the Info tab, without docked ships.</Tooltip>
+  <Description>Makes the grid information on the Info tab of the terminal cover exactly the current ship: the grid and its subgrids on rotors, hinges and pistons, but nothing docked by a connector or landing gear.
+
+- Total and dry mass no longer include other connected ships
+- Blocks, PCU, thrusters and the other counts include the subgrids
+- The tooltip of the two mass rows still shows the mass with all connected ships, without stations
+- The values are refreshed once per second while the terminal is open
+- Client side only, nothing is changed on the blocks or the server</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Commit>98c47a2b96651e1d6a8fd4f2ce0020f7c46e115a</Commit>
+</PluginData>
