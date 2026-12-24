@@ -4,26 +4,27 @@
   <FriendlyName>Rev EngineCore</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevEngineCore</GroupId>
-  <Commit>74e1caf5ead640d1d8d4597c6215ab5130664857</Commit>
+  <Commit>dc9b0acd11fd866a2efe89fe99d607a660be750f</Commit>
   <SourceDirectories>
     <Directory>SharedCore</Directory>
     <Directory>ClientPlugin/src</Directory>
   </SourceDirectories>
-  <NuGetReferences>
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" />
-  </NuGetReferences>
-  <Tooltip>Universal Space Engineers 1 engine optimizations: mmap planet cubemaps, load GC coalescing, voxel compaction &amp; prefetch, clipmap lookahead, MP cubic Hermite sync, and shared grid enclosure bus.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE — expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Tooltip>Universal Space Engineers 1 engine optimizations: bounded mmap planet cubemap cache, load GC coalescing, voxel compaction &amp; prefetch, clipmap lookahead, MP cubic Hermite sync, and shared host-side grid enclosure bus.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev EngineCore v0.7.3 — Universal zero-gameplay-dependency engine optimizations for Space Engineers 1:
-- Memory-mapped planet cubemaps (cuts multi-planet RAM usage) and planet loader GC coalescing
+Rev EngineCore â€” Universal engine optimization plugin for Space Engineers 1 (Pulsar client + Torch server).
+
+Provides zero-gameplay-dependency SE1 engine optimizations (each route individually toggleable in RevEngineCore.EngineHooks.xml):
+- Memory-mapped planet cubemaps (cuts planet RAM usage) and planet loader GC coalescing
 - Voxel storage capacity compaction and physics prefetch + clipmap lookahead
 - Multiplayer cubic Hermite client interpolation and server physics replication priority
-- Shared GridEnclosureService (feeds Rev Weather and Rev Acoustics without duplicate airtightness scans)
-- Async 1024x512 planetary terrain &amp; weather-front atlas worker
+- Shared GridEnclosureService (feeds Rev Weather and Rev Acoustics without duplicate airtightness scans; active in singleplayer and hosted/server worlds only, since Space Engineers runs MyGridGasSystem on the host/server)
 
-Chat diagnostics: /rc voxelram, /rc voxelcompact.
-Repo &amp; issues: https://github.com/revale08-svg/RevEngineCore</Description>
-  <Runtimes>CLR;NETFramework</Runtimes>
+Local files under &lt;UserDataPath&gt;\RevEngineCore\ (respecting -appdata):
+- RevEngineCore.EngineHooks.xml (optional config with per-route toggles and cache caps)
+- PlanetCache\v1\ (memory-mapped planet cubemap cache, ~130 MB per 2048x2048 planet; automatic LRU eviction capped at 1024 MB / 30 days by default, leftover .tmp.* swept on startup)
+
+Chat diagnostics: /rc voxelram, /rc voxelcompact.</Description>
+  <Runtimes>CLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
