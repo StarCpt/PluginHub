@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>199b507a-e86e-40d3-bc6c-c96d7060838c</Id>
+  <RepoId>Mekitoku/HologramAligner</RepoId>
+
+  <FriendlyName>Hologram Aligner</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>Rotate and move projector holograms with the block rotation keys and the mouse wheel.</Tooltip>
+  <Description>Align the hologram of a projector directly in the world, without the sliders in the terminal.
+
+On foot, with no block in hand:
+- \ (US keyboard) or ^ (German keyboard): start or finish, uses the projector you aim at or the closest one. The key can be changed in HologramAligner.cfg
+- Block rotation keys: rotate by 90 degrees
+- Mouse wheel: move along the view direction, with Shift by 5 blocks
+
+You can walk around while aligning, on servers within about 15 m of the grid. The hologram rotates around its center. Access to the projector is required. Client side only, it changes the same settings as the sliders.
+
+Multigrid Projector has a similar function, Align Projection in the terminal. This plugin is for those who only want the alignment, started with a single key.</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Commit>2ee0dce0acd030dbdd681176592fe116e7c36961</Commit>
+</PluginData>
