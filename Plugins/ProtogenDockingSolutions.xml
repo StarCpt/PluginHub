@@ -19,6 +19,6 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Shared</Directory>
   </SourceDirectories>
-  <Commit>e42da24d2588391c2d56b1710df5fa950771392d</Commit>
+  <Commit>d2f8edd2b41faef0f777bc5b6e168f2f37f91c14</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
 </PluginData>
