@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>090cd4b2-c282-4d61-bcca-d3ba25782468</Id>
+  <RepoId>Mekitoku/ToolbarCooldown</RepoId>
+
+  <FriendlyName>Toolbar Cooldown</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>Shows the reload time of weapons, block groups and jump drives as a filling circle in the toolbar.</Tooltip>
+  <Description>Shows the reload time in the toolbar as a circle that fills clockwise, like the cooldowns of an MMORPG. It replaces the dark bar of the game.
+
+- Weapon types: the circle is full when the next gun of this type is ready
+- Single blocks: weapons, turrets, jump drives and blocks with a capacitor
+- Block groups: the circle is full when all blocks of the group are ready, damaged and switched off blocks are ignored
+- The circle is only visible while something is reloading
+- Hand weapons, the toolbar in the G menu and the gamepad display are not changed
+- Client side only, nothing is changed on the blocks or the server</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Commit>1b4cfd212f874024961292d40e1472f88ecee81b</Commit>
+</PluginData>
