@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Never change this ID -->
+  <Id>ef4d0a07-874c-43d7-8025-750b63e41678</Id>
+  <RepoId>Mekitoku/ShipFilter</RepoId>
+
+  <FriendlyName>Ship Filter</FriendlyName>
+  <Author>Mekitoku</Author>
+
+  <Tooltip>One-click button to hide the blocks of docked ships in the Control Panel.</Tooltip>
+  <Description>Adds a rocket button next to the eye button on the Control Panel tab of the terminal. It limits the block list to the current ship, like the ship filter on the Inventory tab.
+
+- Subgrids on rotors, hinges and pistons stay visible, ships docked by a connector are hidden
+- Hidden blocks are removed from the selection, so they are not changed by accident, except for blocks of a selected group
+- Works together with the block search
+- The setting is kept until the game is closed
+- Client side only, nothing is changed on the blocks or the server
+
+A block group stays visible if at least one of its blocks belongs to the current ship. It still controls all of its blocks.
+
+Better Terminal has a similar mode in its block filter dropdown list. This plugin is for those who only want a single button.</Description>
+
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+
+  <Commit>1174a391ff2e2a2cbf11bad4fa3d05fd8b336739</Commit>
+</PluginData>
