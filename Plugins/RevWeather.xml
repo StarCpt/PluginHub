@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
   <Id>revale08-svg/RevWeather</Id>
   <FriendlyName>Rev Weather</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevWeather</GroupId>
-  <Commit>2436d9d10cb36dd1f2ab436718c28666a453154e</Commit>
+  <Commit>590035b017a5645045dd6778391a4695b2f7a1a8</Commit>
   <SourceDirectories>
     <Directory>ClientPlugin/src</Directory>
   </SourceDirectories>
@@ -13,9 +13,9 @@
   </DependencyIds>
   <Asset Name="AssetFolder" Path="ClientPlugin/" />
   <Tooltip>Modern DX11 weather &amp; atmosphere overhaul: 3D volumetric clouds, HDR sun/godrays, Aurora Borealis (MIT port of se-aurora), rain/snow coatings, shelter-aware fog, lightning, glass/visor drops, sonic booms, and volumetric ship spotlights.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE Ã¢â‚¬â€ expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev Weather â€” Unified DX11 weather, atmosphere, and lighting overhaul for Space Engineers 1 (Pulsar client + optional Torch server companion).
+Rev Weather Ã¢â‚¬â€ Unified DX11 weather, atmosphere, and lighting overhaul for Space Engineers 1 (Pulsar client + optional Torch server companion).
 
 Requires Rev RenderBus (enabled automatically via DependencyIds).
 
