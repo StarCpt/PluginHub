@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
   <Id>revale08-svg/Tidewright</Id>
   <FriendlyName>Tidewright</FriendlyName>
   <Author>Revale &amp; ToothlessOneX</Author>
   <GroupId>Tidewright</GroupId>
-  <Commit>a1ab45c7e79b42f5ed26917cbe5c943f5317cedf</Commit>
+  <Commit>84069b8e2773fd065b2585a4ebd6b95422e49ee8</Commit>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
     <Directory>WaterCore</Directory>
@@ -14,9 +14,9 @@
   </DependencyIds>
   <Asset Name="AssetFolder" Path="WaterCore/" />
   <Tooltip>Planetary oceans, lakes, rivers, Fourier waves, volumetric underwater optics, submarines, and full WaterModAPI v22 gameplay by Revale &amp; ToothlessOneX.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE Ã¢â‚¬â€ expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Tidewright â€” Developed by Revale &amp; ToothlessOneX. Requires Rev RenderBus (enabled automatically via DependencyIds).
+Tidewright Ã¢â‚¬â€ Developed by Revale &amp; ToothlessOneX. Requires Rev RenderBus (enabled automatically via DependencyIds).
 
 Full planetary ocean, lake, and flowing river simulation with GPU Fourier waves, volumetric underwater god rays, caustics, Snell's window refraction, underwater XAudio2 sound muffling, and displacement hull buoyancy.
 
