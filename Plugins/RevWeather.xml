@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>revale08-svg/RevWeather</Id>
+  <FriendlyName>Rev Weather</FriendlyName>
+  <Author>Revale</Author>
+  <GroupId>RevWeather</GroupId>
+  <Commit>590035b017a5645045dd6778391a4695b2f7a1a8</Commit>
+  <SourceDirectories>
+    <Directory>ClientPlugin/src</Directory>
+  </SourceDirectories>
+  <DependencyIds>
+    <Id>revale08-svg/RevRenderBus</Id>
+  </DependencyIds>
+  <Asset Name="AssetFolder" Path="ClientPlugin/" />
+  <Tooltip>Modern DX11 weather &amp; atmosphere overhaul: 3D volumetric clouds, HDR sun/godrays, Aurora Borealis (MIT port of se-aurora), rain/snow coatings, shelter-aware fog, lightning, glass/visor drops, sonic booms, and volumetric ship spotlights.</Tooltip>
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+
+Rev Weather â€” Unified DX11 weather, atmosphere, and lighting overhaul for Space Engineers 1 (Pulsar client + optional Torch server companion).
+
+Requires Rev RenderBus (enabled automatically via DependencyIds).
+
+Features:
+- Spherical 3D volumetric cloud decks, HDR atmospheric sun &amp; god rays, and pole-locked Aurora Borealis (MIT port of Viktor Ferenczi's se-aurora; auto-yields if standalone se-aurora is loaded)
+- Pre-lighting surface rain wetness, puddles, ripples, and snow/frost coatings; shelter-aware atmospheric fog, precipitation, forked HDR lightning, 3D glass &amp; helmet visor raindrops, speed-of-sound thunder, and transonic vapor cones &amp; sonic booms
+- Shadowed volumetric ship spotlights (on multiplayer servers without the Torch companion, vanilla spotlight Radius controls stay active for vanilla sync)
+- Optional synoptic weather scheduling (per-world ForecastSchedule.xml) and Aerodynamic Physics (571920453) wind bridge (MP clients gate wind override on server support)
+- Optional gameplay feature (OFF by default): EnableRealisticTemperature in RevWeather.cfg lowers outdoor temperatures for altitude, latitude, water, and snow/ice (affects outdoor farm plots and suit energy when enabled)
+
+Local files under &lt;UserDataPath&gt;\RevWeather\ (respecting -appdata): RevWeather.cfg, RevWeather.log, ForecastSchedule.xml, Forecasts\, and ShaderCache\.
+
+Chat commands: /rw (status), /rw help.</Description>
+  <Runtimes>CLR</Runtimes>
+  <Platforms>Windows;Proton</Platforms>
+</PluginData>
